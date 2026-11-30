@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" 
+
+    type="application/xml" 
+
+    schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader>
+    <fileDesc>
+        <titleStmt>
+            <title>Manlius</title>
+        </titleStmt>
+        <publicationStmt>
+            <publisher>Inconnu</publisher>
+        </publicationStmt>
+        <sourceDesc>
+            <scriptStmt>
+                <p>Transcription Manlius</p>
+            </scriptStmt>
+        </sourceDesc>
+    </fileDesc>
+</teiHeader>
+    
+    <text>
+        <front>
+            <castList>
+                <castItem xml:id="torquatus"> <roleName>Torquatus</roleName></castItem>
+                <castItem xml:id="omphale"><roleName>Omphale</roleName>, <roleDesc>Princesse de...</roleDesc></castItem>
+                <castItem xml:id="phenice"><roleName>Phenice</roleName></castItem>
+            </castList>
+        </front>
+        
+        <body>
+            <head n="5">Scène V.</head>
+            <stage type="setting" rend="caps">Torquatus, Omphale, Phenice</stage>
+            <sp who="#torquatus" toWhom="#torquatus">
+                <speaker>Torquatus</speaker>
+                <l> Quel sujet dans ce lieu vous ameine ?</l>
+                <l> Est-ce pitié, Madame, est-ce amour, est-ce haine ?</l>
+            </sp>
+            <sp who="#omphale" toWhom="#torquatus">
+                <speaker>Omphale</speaker>
+                <l>C'est l'estime, Seigneur, que conservent entre eux</l>
+                <l>Les plus grands ennemis, quand ils sont genereux.</l>
+                <l>De l'injuste destin, la fiere Barbarie</l>
+                <l>Me forçant malgré moy d'estre vostre ennemie.</l>
+                <l>Vostre vertu m'empesche au moins de vous haïr</l>
+                <l>Jusqu'à vouloir vous perdre, ou jusqu'à vous trahir.</l>
+                <l>Apprenez donc, Seigneur, que tout le Camp murmure,</l>
+                <l>Et que vostre fils la funeste avanture</l>
+                <l>Jette tant de fureur dans l'ame des soldats,</l>
+                <l>Que vostre gloire &amp; vous, ne s'en sauveront pas.</l>
+            </sp>
+            <sp who="#torquatus" toWhom="#omphale">
+                <speaker>Torquatus</speaker>
+                <l>Quoy, la Princesse Omphale est sensible à ma gloire?</l>
+            </sp>
+            <sp who="#omphale" toWhom="#torquatus">
+                <speaker>Omphale</speaker>
+                <l>Je l'ay toûjours esté; si j'en croy ma memoire,</l>
+                <l>Et c'est par ce motif, que j'ay tant combatu,</l>
+                <l>Un amour dont l'effet blessoit vostre vertu.</l>
+            </sp>
+        <sp>
+            <speaker>Torquatus</speaker>
+            <l>Peut-estre cét orgueil a t'il une autre cause,</l>
+            <l>Car de tous vos secrets, nous sçavons quelque chose,</l>
+            <l>Mon fils vous fait pitié, vous craignez son trépas</l>
+        </sp>
+        <sp who="#omphale" toWhom="#torquatus">
+        <speaker>Omphale</speaker>
+        <l>Il est vray, je le crains; je ne m'en deffens pas;</l>
+        <l>Si je plains d'un heros la triste destinée,</l>
+        <l>Une pitié si noble, est d'une ame bien née;</l>
+        <l>Et quand ce motif seul me forceroit d'agir,</l>
+        <l>Ce n'est pas un secret dont je deusse rougir;</l>
+        <l>Un si beau mouvement ne feroit pas un crime.</l>
+        </sp>
+        <sp who="#torquatus" toWhom="#omphale">
+        <speaker>Torquatus</speaker>
+        <l>Pourquoy donc le cacher, s'il est fi légitime?</l>
+        <l>Pourquoy l'enveloper d'une feinte terreur,</l>
+        <l>Et donner des advis d'une fausse rumeur?</l>
+        <l>Que ne me dites vous, je crains pour ce que j'ayme?</l>
+        <l>Accordez Manlius à mon amour extréme,</l>
+        <l>Faites moy ce présent</l>
+        </sp>
+        <sp who="#omphale" toWhom="#torquatus">
+        <speaker>Omphale</speaker>
+        <l>Pour conserver ses jours</l>
+        <l>Une telle priere est un faible secours;</l>
+        <l>La mort de ce Heros n'est que trop assurée,</l>
+        <l>Mes mal-heurs, vostre amour, &amp; le sort l'ont jurée,</l>
+        <l>Je vois bien que je fais un inutile effort.</l>
+        <l>Hélas! il perira.</l>
+        </sp>
+        <sp who="#torquatus" toWhom="#omphale">
+        <speaker>Torquatus</speaker>
+        <l>Moderez ce transport</l>
+        <l>Vous pourrez le sauver, si son trépas vous touche;</l>
+        <l>Son arrest luy fera donné par vostre bouche;</l>
+        <l>Tout mon Rival qu'il est, la mort dépend de vous</l>
+        <l>Je vous laisse y penser. Camille vient à nous,</l>
+        <l>Un pareil entretien doit finir auprès d'elle.</l>
+        <stage type="exit">Il sort.</stage>
+        </sp>
+        </body>
+    </text>
+</TEI>
