@@ -1,0 +1,93 @@
+<?xml-model href="https://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" 
+
+    type="application/xml" 
+
+    schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader>
+    <fileDesc>
+        <titleStmt>
+            <title>Article « Crétins » de L'Encyclopédie, ou Dictionnaire raisonné des sciences, des arts et des métiers, par une société de gens de lettres</title>
+            <respStmt>
+                <name>Thibault Le Fur</name>
+                <resp>Encodage TEI</resp>
+            </respStmt>
+        </titleStmt>
+        <publicationStmt>
+            <publisher>Thibault Le Fur</publisher>
+            <pubPlace>Lorient</pubPlace>
+            <date when="2026">2026</date>
+            <idno type="filename">TD_TEI_Autonomie_Thibault_Le_Fur.xml</idno>
+            <availability> <p> Travail réalisé dans le cadre du cours de TEI du Master Métiers du livre et de l'édition.</p> </availability>
+        </publicationStmt>
+        <sourceDesc>
+            <bibl>
+                <title>L'Encyclopédie ou Dictionnaire raisonné des sciences, des arts et des métiers</title>
+                <author>Denis Diderot et Jean le Rond d'Alembert</author>
+                <pubPlace>Paris</pubPlace>
+                <ref target="https://fr.wikisource.org/wiki/L%E2%80%99Encyclop%C3%A9die/1re_%C3%A9dition/CRETINS"> Artcile CRÉTINS </ref>
+                <date when="1751">1751</date>
+            </bibl>
+             <bibl>
+            <title>L'Encyclopédie ou Dictionnaire raisonné des sciences, des arts et des métiers</title>
+            <author>Denis Diderot et Jean le Rond d'Alembert</author>
+            <pubPlace>Genève</pubPlace>
+            <date when="1777">1777</date>
+            <ref target="https://www.e-rara.ch/gep_r/doi/10.3931/e-rara-16690"></ref>
+        </bibl>
+        <listWit>
+        <witness xml:id="premiereEdition1751"></witness>
+        <witness xml:id="editionGeneve1777"></witness>
+    </listWit>
+        </sourceDesc>
+        </fileDesc>
+    <encodingDesc>
+       <p>Le contenu du texte original est conservé tel qu'il apparaît dans la source donnée. Il n'est donc pas modernisé ou réécrit. La transcription est réalisée par copier-coller et modifiée au fur et à mesure pour être conforme.</p>
+
+    <p>Rencontrant des difficultés pour trouver un article conforme aux consignes et pour utiliser l'ENCCRE, je me suis aidé de l'IA pour trouver une seconde édition consultable en ligne qui comprend des modifications. Pour le second texte, cependant, je n'ai pas pu faire un copier-coller simple comme pour le précédent, j'ai dû le relire et le réécrire en prenant en compte les différences avant de pouvoir l'intégrer. Il est donc possible qu'il ne soit pas parfait dans sa retranscription. Il possède quelques modifications très légères dans l'orthographe et la formulation de certaines phrases comparé à la première édition.</p>
+
+    <p>Pour l'intégration de la seconde version de l'article, j'ai décidé d'utiliser lem et rdg pour marquer une différence claire entre les deux éditions et rendre la réalisation du travail plus digeste. Je considère ainsi la première édition comme le texte de référence et la seconde comme une variante. Concernant le lien pour le renvois de la seconde édition, comme j'ai dû recopier une version manuscrite en pdf je n'ai pas de lien vers le renvois de cette édition, j'ai donc intégrer le même lien que celui la premiere edition.</p>
+   
+   <p> J'ai utilisé l'élement note pour ajouter plusieurs précisions sur l'encodage. Deux notes servent à indiquer deux changements entre les éditions et leur nature, une troisième donne des informations complémentaires sur le Valais et la dernière note indique vers quel article dirige le renvois. </p>
+
+   <p> Pour l'encodage de la notice alternative j'ai décidé d'utiliser l'attribut "wit" pour indiquer de quelle édition provient la variation. </p>
+
+   <p> La seconde édition n'est pas retranscrite intégralement. Seules les différences relevées entre les deux éditions sont intégrées dans le texte de la première édition. </p>
+  
+    </encodingDesc>
+    <revisionDesc>
+    <change when="2026-10-24">Création du fichier TEI et début de réalisation du TD4.</change>
+    <change when="2026-10-31">Suite de la réalisation du TD4.</change>
+    <change when="2026-11-01">Finalisation du TD4 et début du TD5.</change>
+    <change when="2026-11-04">Finalisation du TD5.</change>
+    <change when="2026-11-07">Début de réalisation du TD6.</change>
+    <change when="2026-11-08">Finalisation du TD6.</change>
+    <change when="2026-11-22">Modification de l'encodage pour intégrer la version alternative de la notice et corriger les erreurs avec les balises seg. </change>
+    </revisionDesc>
+</teiHeader>
+
+<text>
+    <body>
+        <div type="article">
+            <head>CRETINS</head>
+
+            <p>
+            CRETINS, s. m. plur. (Hist. mod.) on donne ce nom à une espece d’hommes qui naissent dans le 
+            <seg> <placeName>Valais</placeName> <note> Le Valais est un canton qui se trouve dans le sud de la Suisse </note> </seg>
+             en assez grande quantité, &amp; sur-tout à <placeName>Sion</placeName> leur capitale. Ils sont sourds, muets, imbecilles, presque insensibles aux coups, &amp; portent des
+              <app> <lem>goêtres</lem> <rdg wit="#editionGeneve1777">goitres</rdg> <note> Changement d'orthographe entre les deux éditions </note> </app>
+               pendans jusqu’à la ceinture ; assez bonnes gens d’ailleurs, ils sont incapables d’idées, &amp; n’ont qu’une sorte d’attrait assez violent pour leurs besoins. 
+               Ils s’abandonnent aux plaisirs des sens de toute espece, &amp; leur imbecillité les empêche d’y voir aucun crime. 
+               La simplicité des peuples du <placeName>Valais</placeName> leur fait regarder les Cretins comme les anges tutélaires des familles, &amp; ceux qui n’en ont pas se croyent assez mal avec le ciel.
+                Il est difficile d’expliquer la cause &amp; l’effet du <term>Cretinage</term>. La malpropreté, l’éducation, la chaleur excessive de ces vallées, les eaux, les goêtres même, sont communs à tous les enfans de ces peuples.
+                 Ils ne naissent pas cependant tous Cretins. Il en mourut 
+                 <app> <lem>un à <placeName>Sion</placeName> </lem> <rdg wit="#editionGeneve1777">à <placeName>Sion</placeName> </rdg> <note> Disparition du mot "un" entre les deux éditions  </note> </app>
+                   pendant le séjour que fit en cette ville <persName>M. le comte de Maugiron</persName>, de la <orgName>société royale de <placeName>Lyon</placeName></orgName> ; on ne voulut point lui permettre de le faire ouvrir.
+                    Il s’est borné à examiner (apparemment sur le vivant) les deux sexes ; il n’y a rien remarqué extérieurement d’extraordinaire que la peau d’un jaune fort livide.
+                     <app> <lem>Voyez Valais <ref target="https://fr.wikisource.org/wiki/L%E2%80%99Encyclop%C3%A9die/1re_%C3%A9dition/VALLAIS,_le"> Article VALAIS </ref> </lem> <rdg wit="#editionGeneve1777"> V. VALAIS <ref target="https://fr.wikisource.org/wiki/L%E2%80%99Encyclop%C3%A9die/1re_%C3%A9dition/VALLAIS,_le"> Article VALAIS </ref> </rdg> <note> Ce renvoi dirige vers l'article sur le Valais dans l'encyclopédie. </note>  </app>.
+                      Ce détail est tiré d’un mémoire de <persName>M. le comte de Maugiron</persName>, dont l’extrait nous a été communiqué, &amp; qui a été lu à la <orgName>société royale de <placeName>Lyon</placeName></orgName>. (O)
+            </p>
+        </div>
+    </body>
+</text>
+</TEI>
