@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <?xml-model href="https://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" 
-
+    
     type="application/xml" 
-
+    
     schematypens="http://relaxng.org/ns/structure/1.0"?>
 
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
     <teiHeader xml:lang="fr"> 
-        <fileDesc><titleStmt><title></title></titleStmt>
+        <fileDesc><titleStmt><title>Jouissance</title></titleStmt>
             <publicationStmt><p></p></publicationStmt>
             <sourceDesc><p></p></sourceDesc>
             
@@ -15,7 +15,7 @@
     </teiHeader>
     <text>
         <body>
-        <head>Jouissance</head>
+            <head>Jouissance</head>
             <lg type="quatrain" rhyme="abba">
                 <l> Aujourd'hui dans tes bras <caesura/> j'ai demeuré pâmée, <rhyme label="a"> </rhyme> </l>    
                 <l>Aujourd'hui, cher <name>Tirsis</name>,<caesura/> ton amoureuse ardeur </l>
