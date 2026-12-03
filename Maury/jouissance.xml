@@ -1,5 +1,4 @@
 <?xml version="1.0" encoding="UTF-8"?>
-
 <?xml-model href="https://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" 
 
     type="application/xml" 
@@ -9,21 +8,19 @@
     <teiHeader>
         <fileDesc>
             <titleStmt>
-                <title> 
-                </title>
+                <title></title>
             </titleStmt>
             <publicationStmt>
-                <p>  
-                </p>
+                <p></p>
             </publicationStmt>
             <sourceDesc>
-                <p>  
-                </p>
+                <p></p>
             </sourceDesc>
         </fileDesc>
     </teiHeader>
-    
+    <text>
     <head>Jouissance</head>
+    <body>
     <lg type="quatrain">
         <l>Aujourd'hui dans tes bras<caesura/> j'ai demeuré pâmée,</l> 
         <l>Aujourd'hui, cher <name>Tirsis</name>,<caesura/> ton amoureuse ardeur</l>
@@ -46,4 +43,6 @@
         <l>Je meurs entre les bras<caesura/> de mon fidèle Amant,</l>
         <l>Et c'est dans cette mort<caesura/> que je trouve la vie.</l>
     </lg>
+    </body>
+    </text>
 </TEI>
