@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xsl:stylesheet xmlns:xsl="http://www.w3.org/1999/XSL/Transform"
+    xmlns:xs="http://www.w3.org/2001/XMLSchema"
+    xmlns:tei="http://www.tei-c.org/ns/1.0"
+    exclude-result-prefixes="xs"
+    version="2.0">
+    
+    <xsl:template match="tei:TEI">  
+        <html>
+            <head></head>
+            <body>
+                <xsl:apply-templates select="tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:title"/>
+                <xsl:apply-templates select="//tei:lem"/>
+                <xsl:apply-templates select="//tei:listBibl/tei:bibl [@xml:id='Yverdon']/tei:title"/>
+                <xsl:apply-templates select="//tei:rdg"/>
+            
+            </body>
+        </html>
+    
+    </xsl:template>
+    <xsl:template match="tei:title">
+        <h1 style="font-size:36pt"><center>Encyclopédie de ENCCRE</center></h1>
+    </xsl:template>
+    <xsl:template match="tei:lem">
+        <p><font color="green"><center><xsl:apply-templates/></center></font></p>
+    </xsl:template>
+    <xsl:template match="tei:listBibl//tei:title">
+        <h1 style="font-size:36pt"><center><xsl:apply-templates/></center></h1>
+    </xsl:template>
+    <xsl:template match="tei:rdg">
+        <p><font color="purple"><justifytext><xsl:apply-templates/></justifytext></font></p>
+    </xsl:template>
+    <xsl:template match="tei:sense">
+        <p><xsl:apply-templates/></p>
+    </xsl:template>
+    <xsl:template match="tei:hi">
+        <i><xsl:apply-templates/></i>
+    </xsl:template>
+    <xsl:template match="tei:name">
+        <b><xsl:apply-templates/></b>
+    </xsl:template>
+    <xsl:template match="tei:ref">
+        <font color="blue"><u><xsl:apply-templates/></u></font>
+    </xsl:template>
+    
+    
+</xsl:stylesheet>
