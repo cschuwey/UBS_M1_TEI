@@ -7,27 +7,20 @@
 
    <xsl:template match="tei:TEI">
          <html>
-            <head>
-               <title>Jouissance</title>
-            </head>
+            <head></head>
             <body>
-                <hi>Jouissance</hi>
                   <xsl:apply-templates select="tei:text/tei:body"/>
-
-                  <xsl:template match="tei:l">
-                      <p><xsl:apply-templates/></p>
-                   </xsl:template>
-
-                <!--Il n'y a pas de remarques dans cet exercice qu'on a fait, mais on va faire comme si-->
-               <p><xsl:apply-templates select="tei:note"></p>
-               
             </body>
           </html>
-         </xsl:template>
+   </xsl:template>
 
-         <!--Variente en rouge-->
-         <xsl:template match="tei:rdg">
-            <span style="color:red"><xsl:apply-templates/></span>
-         </xsl:template>
+    <xsl:template match="tei:l">
+      <p><xsl:apply-templates/></p>
+    </xsl:template>
+
+    <xsl:template match="tei:title">
+    <h1 style="color:red; text-align:center; font-weight:bold">
+   <xsl:apply-templates/>
+   </h1>
 
 </xsl:stylesheet>
