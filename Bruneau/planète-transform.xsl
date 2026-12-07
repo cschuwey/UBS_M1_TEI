@@ -8,24 +8,36 @@
     <xsl:template match="tei:TEI">
         <html>
             <head></head>
-                <body><h1 style="font-family: Comic Sans MS ; color: blue">Encyclopédie ENCCRE</h1>
-                    <xsl:apply-templates select="tei:text//tei:lem"></xsl:apply-templates>
-                    <h1 style="font-family: Comic Sans MS ; color: darkred">Encyclopédie Yverdon</h1>
-                    <xsl:apply-templates select="tei:text//tei:rdg"></xsl:apply-templates>
+            <body>
+                <h1 style="font-family: Georgia ; color: darkblue">Encyclopédie ENCCRE</h1>
+                <main style="background-color: darkblue"><xsl:apply-templates select="tei:text//tei:lem"></xsl:apply-templates></main>
+                    <h1 style="font-family: Georgia ; color: purple">Encyclopédie Yverdon</h1>
+                <main style="background-color: purple"><xsl:apply-templates select="tei:text//tei:rdg"></xsl:apply-templates></main>
                 </body> 
         </html>
         
         
     </xsl:template>
     
+    <xsl:template match="tei:form">
+        <strong><center><span style="font-family: Georgia;"><span style="background-color: lightgrey;"><span style="color: black;"><xsl:apply-templates></xsl:apply-templates></span></span></span></center></strong>
+    </xsl:template>
+    <xsl:template match="tei:gramGrp">
+        <center><xsl:apply-templates></xsl:apply-templates></center>
+    </xsl:template>
+    
+    <xsl:template match="tei:usg">
+        <center><xsl:apply-templates></xsl:apply-templates></center>
+    </xsl:template>
+    
     <xsl:template match="tei:lem">
-        <font color="darkblue"><xsl:apply-templates></xsl:apply-templates></font>
+        <span style="font-family: Tahoma;"><font color="white"><xsl:apply-templates></xsl:apply-templates></font></span>
         
         
     </xsl:template>
     
    <xsl:template match="tei:rdg">
-       <font color="red"><xsl:apply-templates></xsl:apply-templates></font>
+       <span style="font-family: Tahoma;"><font color="white"><xsl:apply-templates></xsl:apply-templates></font></span>
    </xsl:template>
     
     <xsl:template match="tei:p">
