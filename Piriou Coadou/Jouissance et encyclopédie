@@ -19,7 +19,7 @@
         </html>
     </xsl:template>
     <xsl:template match="tei:head">
-        <head><strong><center><xsl:apply-templates/></center></strong></head>
+        <head><strong><center><span style="font-family: Helvetica"><xsl:apply-templates/></span></center></strong></head>
         
     </xsl:template>
         
