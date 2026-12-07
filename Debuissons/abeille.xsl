@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xsl:stylesheet xmlns:xsl="http://www.w3.org/1999/XSL/Transform"
+    xmlns:xs="http://www.w3.org/2001/XMLSchema"
+    xmlns:tei="http://www.tei-c.org/ns/1.0"
+    exclude-result-prefixes="xs"
+    version="2.0">
+    
+    <xsl:template match="tei:TEI">
+        <html>
+            <head>
+            </head>
+            <body>
+                <xsl:apply-templates select="//tei:orth"/>
+                <xsl:apply-templates select="//tei:number"/>
+                <xsl:apply-templates select="//tei:def"/>
+                <xsl:apply-templates select="//tei:note"/>
+                <xsl:apply-templates select="//tei:gen"/>
+                <xsl:apply-templates select="//tei:usg"/>
+            </body>
+        </html>
+    </xsl:template>
+
+     <!-- Mot Abeille -->
+    <xsl:template match="tei:orth">
+    <span style="font-weight: bold; text-transform: uppercase; color: black background-color: yellow; font-size: 16pt;">
+</xsl:template>
+
+  <!-- Nombre : singulier -->
+    <xsl:template match="tei:number">
+        <span style="font-weight: bold; font-style: italic; font-size: 12pt;">
+            <xsl:apply-templates/>
+        </span>
+    </xsl:template>
+
+   <!-- Genre : féminin -->
+    <xsl:template match="tei:gen">
+        <span style="font-weight: bold; font-style: italic; font-size: 12pt;">
+            <xsl:apply-templates/>
+        </span>
+    </xsl:template>
+
+       <!-- Domaine d'usage -->
+    <xsl:template match="tei:usg">
+        <span style="font-weight: bold; font-size: 12pt;">
+            <xsl:apply-templates/>
+        </span>
+    </xsl:template>
+
+</xsl:stylesheet>
+
+
+                  
+                    
