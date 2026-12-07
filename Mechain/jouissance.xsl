@@ -11,6 +11,7 @@
             <head></head>
             <body>
                 <xsl:apply-templates select="//tei:front/tei:head"/>
+                <xsl:apply-templates select="//tei:lg"/>
                 <xsl:apply-templates select="//tei:lg/tei:l"/>
             </body>
         </html>
@@ -19,7 +20,7 @@
     
     
     <xsl:template match="tei:front/tei:head">
-        <p><font style="bold" style="text-align: center" font-size="20"><xsl:apply-templates/></font></p>
+        <p><font style="bold ; text-align:center" font-size="20"><xsl:apply-templates/></font></p>
         <br/>
     </xsl:template>
     
