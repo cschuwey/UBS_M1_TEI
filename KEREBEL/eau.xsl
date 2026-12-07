@@ -20,5 +20,11 @@
              <xsl:apply-templates/>
         </span>
     </xsl:template>
+
+      <xsl:template match="tei:rdg[tei:p]">
+        <span style="color:purple">
+             <xsl:apply-templates/>
+        </span>
+      </xsl:template>
     
 </xsl:stylesheet>
