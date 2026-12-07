@@ -22,7 +22,10 @@
 
      <!-- Mot Abeille -->
     <xsl:template match="tei:orth">
-    <span style="font-weight: bold; text-transform: uppercase; color: black background-color: yellow; font-size: 16pt;">
+    <span style="font-weight: bold;text-transform: uppercase; background-color: yellow; font-size: 16pt;">
+        <xsl:value-of select="text()[1]"/>
+    </span>
+    <xsl:apply-templates select="tei:app"/>
 </xsl:template>
 
   <!-- Nombre : singulier -->
@@ -46,8 +49,11 @@
         </span>
     </xsl:template>
 
+<!-- Note critique -->
+    <xsl:template match="tei:note">
+        <div style="display:block; font-size:12pt; font-weight:normal; color: grey">
+            <xsl:apply-templates/>
+        </div>
+    </xsl:template>
+
 </xsl:stylesheet>
-
-
-                  
-                    
