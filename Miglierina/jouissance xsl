@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xsl:stylesheet xmlns:xsl="http://www.w3.org/1999/XSL/Transform"
+    xmlns:xs="http://www.w3.org/2001/XMLSchema"
+    xmlns:tei="http://www.tei-c.org/ns/1.0"
+    exclude-result-prefixes="xs"
+    version="2.0">
+    
+    <xsl:template match="tei:TEI"> <!-- hors contexte -->
+        
+        <html> <!-- en contexte -->
+            
+            <head></head>
+            
+            <body>
+                
+                <xsl:apply-templates select="//tei:text/tei:body"/> <!-- ou et quoi -->
+                
+                
+            </body>
+            
+        </html>
+        
+    </xsl:template>
+    
+    <xsl:template match="tei:head"> <!-- hors contexte -->
+        <!-- en contexte -->
+        <span style="color:red"><xsl:apply-templates/></span> <!-- comment -->
+        <hr/> <!-- trait -->
+    </xsl:template>
+    
+    <xsl:template match="tei:lg"> <!-- hors contexte -->
+        <!-- en contexte -->
+        <xsl:apply-templates/> <!-- comment -->
+        <br/>  <!-- saut de ligne -->
+    </xsl:template>
+    
+    <xsl:template match="tei:l"> <!-- hors contexte -->
+        <!-- en contexte -->
+        <xsl:apply-templates/> <!-- comment -->
+        <br/> 
+    </xsl:template>
+
+    <xsl:template match="tei:rhyme"> <!-- hors contexte -->
+        <!-- en contexte -->
+        <span style="color:blue"><xsl:apply-templates/></span> <!-- comment -->
+    </xsl:template>
+    
+    <xsl:template match="tei:name"> <!-- hors contexte -->
+        <!-- en contexte -->
+        <strong><xsl:apply-templates/></strong> <!-- comment -->
+    </xsl:template>
+    
+</xsl:stylesheet>
