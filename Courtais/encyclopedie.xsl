@@ -35,7 +35,7 @@
     </xsl:template>
     
     <xsl:template match="tei:rdg[@source='#encyclopédie1770']">
-        <p style="color:red"><xsl:apply-templates/></p>
+        <p style="color:red"> <em>version 1770: </em><xsl:apply-templates/></p>
     </xsl:template>
     
 </xsl:stylesheet>
