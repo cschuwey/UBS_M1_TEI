@@ -1,14 +1,10 @@
-<?xml-model href="https://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" 
 
-    type="application/xml" 
-
-    schematypens="http://relaxng.org/ns/structure/1.0"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
   <teiHeader>
-    <fileDesc>
-      <titleStmt><title></title> </titleStmt>
-        <publicationStmt><p></publicationStmt><sourceDesc><p/></sourceDesc>
-    </fileDesc>
+   <fileDesc><titleStmt><title>Poème Jouissance</title></titleStmt>
+            <publicationStmt><p>Edition Numérique Etudiante</p></publicationStmt>
+            <sourceDesc><p>Poème de Madame de Villedieu</p></sourceDesc>
+        </fileDesc>
   </teiHeader>
 
   
@@ -16,22 +12,25 @@
 <body>
   <head>Jouissance</head>
   <lg type="quatrain" rhyme="abba">
-    <l>Aujourd'hui dans tes bras<caesura/>j'ai demeuré<seg>pâ<rhyme label="a">mée</rhyme></seg></l>
-    <l>Aujourd'hui, cher<name>Trisis</name>, ton amoureuse ardeur</l>
-    <l>Triomphe impunément de toute ma pudeur</l>
-    <l>Et je cède aux transports dont mon âme est charmée.</l>
+      <l>Aujourd'hui dans tes bras j'ai demeuré <rhyme label="a">pâmée</rhyme></l>
+      <l>Aujourd'hui, cher <persName>Trisis</persName>, ton amoureuse <rhyme label="b">ardeur</rhyme></l>
+      <l>Triomphe impunément de toute ma <rhyme label="b">pudeur</rhyme></l>
+      <l>Et je cède aux transports dont mon âme est <rhyme label="a">charmée</rhyme>.</l>
+    </lg>
+    
+    <lg type="quatrain">
+        <l>Ta flamme et ton respect m'ont enfin <rhyme label="a">désarmée</rhyme>;</l> 
+        <l>Dans nos embrassements, je mets tout mon <rhyme label="b">bonheur</rhyme></l>
+        <l>Et je ne connais plus de vertu ni <seg>d'</seg> <rhyme label="b">honneur</rhyme></l>
+        <l>Puisque j'aime <persName>Tirsis</persName> et que j'en suis <rhyme label="a">aimée</rhyme>.</l>  
+    </lg>
+    
+    <lg type="tercet">
+        <l>O vous, faibles esprits, qui ne connaissez pas</l>
+        <l>Les plaisirs les plus doux que l'on goûte ici-bas,</l>
+        <l>Apprenez les transports dont mon âme est ravie !</l>
   </lg>
-  <lg type="quatrain">
-    <l>Ta flamme et ton respect m'ont enfin désarmée ;</l>
-    <l>Dans nos embrassements, je mets tout mon bonheur</l>
-    <l>Et je ne connais plus de vertu ni d'honneur</l>
-    <l>Puisque j'aime Tirsis et que j'en suis aimée.</l>
-  </lg>
-  <lg type="tercet">
-    <l>O vous, faibles esprits, qui ne connaissez pas</l>
-    <l>Les plaisirs les plus doux que l'on goûte ici-bas,</l>
-    <l>Apprenez les transports dont mon âme est ravie !</l>
-  </lg>
+    
   <lg type="tercet">
     <l>Une douce langueur m'ôte le sentiment,</l>
     <l>Je meurs entre les bras de mon fidèle Amant,</l>
