@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<TEI xmlns="http://www.tei-c.org/ns1.0">
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<?xml-stylesheet type="xsl" href="Canard.xsl"?>
     <teiHeader>
         <fileDesc>
             <titleStmt>
@@ -79,6 +80,7 @@
  <!--Est-ce que je reforme les phrases en enlevant les ; ?-->
 
 </choice>
+<lem wit="a">
 <sense n="1" value="1">
 <sense n="a">
                 <def> 
@@ -160,9 +162,9 @@
             </def>
             </sense>
             </sense>
-            
+            </lem>
 
-            
+            <rdg wit="a">
             <sense n="2">
             <sense n="a">
             <def>
@@ -274,6 +276,7 @@
 </def>
 </sense>
             </sense>
+            </rdg>
             </entry>
         </body>
     </text>
