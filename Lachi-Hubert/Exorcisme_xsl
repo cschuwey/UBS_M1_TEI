@@ -9,6 +9,12 @@
         <html>
             <head>
                 <style>
+                    body {
+                    max-width: 900px; margin: auto; padding: 100px;
+                    }
+                    h1 {
+                    text-align: center;
+                    }
                     .variation {
                     color: transparent;
                     font-size: 0.4em;
@@ -18,6 +24,7 @@
                     color: red;
                     font-size: 1em;
                     }
+                    
                 </style>
             </head>
             <body>
