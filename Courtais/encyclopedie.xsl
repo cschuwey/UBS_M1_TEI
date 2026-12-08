@@ -27,15 +27,35 @@
         <em>
             <xsl:apply-templates select="tei:sense/tei:def"/>
         </em>
-    <p>
+    </p>
 </xsl:template>
     
     <xsl:template match="tei:p">
         <p><xsl:apply-templates/></p>
+
     </xsl:template>
     
     <xsl:template match="tei:rdg[@source='#encyclopédie1770']">
-        <p style="color:red"> <em>version 1770: </em><xsl:apply-templates/></p>
+        <p style="color:royalblue"> 
+                  <em>
+            <xsl:text>Version 1770 : </xsl:text>
+        </em>
+ <xsl:apply-templates/></p>
     </xsl:template>
+
+    <xsl:template match="tei:rdg[@source='#encyclopédie1751']">
+        <p style="color:midnightblue"> 
+                  <em>
+            <xsl:text>Version 1751 : </xsl:text>
+        </em>
+ <xsl:apply-templates/></p>
+    </xsl:template>
+
+<xsl:template match="tei:note">
+         <em style="slategray">
+           (<xsl:apply-templates/>)
+        </em>
+    </xsl:template>
+  
     
 </xsl:stylesheet>
