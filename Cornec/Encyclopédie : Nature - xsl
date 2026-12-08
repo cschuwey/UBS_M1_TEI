@@ -31,12 +31,14 @@
                                 font-style: normal;
                                 }
                             </style>
+                            
                         </head>
             <body>
                 <xsl:apply-templates select="tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:title"/>
                 <xsl:apply-templates select="//tei:lem"/>
                 <xsl:apply-templates select="//tei:listBibl/tei:bibl [@xml:id='Yverdon']/tei:title"/>
                 <xsl:apply-templates select="//tei:rdg"/>
+                <xsl:apply-templates select="//tei:link"/>
             
             </body>
         </html>
@@ -63,12 +65,20 @@
     <xsl:template match="tei:name">
         <b><xsl:apply-templates/></b>
     </xsl:template>
-    <xsl:template match="tei:ref">
-        <font color="blue"><u><xsl:apply-templates/></u></font>
-    </xsl:template>
-    
-    
-</xsl:stylesheet>
+                <xsl:template match="tei:ref">
+                    <a>
+                        <xsl:attribute name="href">
+                            <xsl:value-of select="tei:link/@target"/>
+                        </xsl:attribute>
+                        <xsl:attribute name="target">_blank</xsl:attribute>
+                        <span style="color: blue; text-decoration: underline;">
+                            <xsl:apply-templates select="text()"/>
+                        </span>
+                    </a>
+                </xsl:template>
+                
+               
+                
     
     
 </xsl:stylesheet>
