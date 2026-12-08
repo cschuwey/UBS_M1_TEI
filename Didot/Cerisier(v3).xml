@@ -37,7 +37,7 @@
                 <p>Encodage réalisé dans le cadre du cours de TEI de M.SCHUWEY, année scolaire 2026-2027</p>
             </projectDesc>
             <editorialDecl>
-                <p>J'ai fait le choix d'utiliser la balise entry, car me^me si elle impose une organisation plus rigide, elle me permet d'utiliser les balises dictScrap et seg afin d'essayer d'organiser mon encodage au mieux (enfin c'est ce qui m'a semblé être le mieux).</p>
+                <p>J'ai fait le choix d'utiliser la balise entry, car même si elle impose une organisation plus rigide, elle me permet d'utiliser les balises dictScrap et seg afin d'essayer d'organiser mon encodage au mieux (enfin c'est ce qui m'a semblé être le mieux).</p>
                 <p>J'ai utilisé dictScrap afin de regrouper des élèments qui n'aureint pas pu être regroupés dans le même élément form et d'y inserer également la balise etym.</p>
                 <p>Je suis partie du principe de la balise def représente la définition excate du mot, qui aurait pu être trouvée dans un dictionnaire, tandis que j'ai utilisé la balise sense pour la seconde partie, constituée de paragraphes qui apportent des précisions, des exemples, du contexte... (du sens quoi). J'ai ensuite utilisé des balises seg afin de découper et oragniser mes paragraphes.</p>
                 <p>Ne pouvant pas utiliser la balise xr dans rdg, j'ai choisi de garder l'élément ref, en précisant sont type. Cross-reference pour une autre notice, ouvrage pour un autre ouvrage.</p>
@@ -60,10 +60,9 @@
         <body>
             <entry>
                 <dictScrap>
-                    <orth rend="caps">Cerisier</orth>,
+                    <orth rend="caps">Cerisier</orth>
                     <seg type="precision_editoriale" subtype="modification">
                         <app>
-                            <rdg wit="#EDA"></rdg>
                             <rdg wit="#EY">(R)</rdg><note>La lettre R indique que l'article est une modification de celui que l'on retrouve dans l'Encyclopédie de Diderot et d'Alembert.</note></app>
                     </seg>
                     <gramGrp>
@@ -89,15 +88,15 @@
                                 <bibl>
                                     <author xml:id="Tournefort">Tournefort</author>, 
                                     <title> Inst. rei herb.</title></bibl></cit>
-                            <emph>Voyez</emph><ref type="cross_reference" rend="caps">Plante</ref>.
-                            <emph><seg type="attribution" subtype="marque_collaborateur">(I)</seg><note>La lettre I fait indique la signature de l'auteur de cette partie de l'article. Ici c'est donc la signature de Daubenton</note></emph></rdg>
+                            <emph>Voyez </emph><ref type="cross_reference" rend="caps">Plante</ref>.
+                            <emph><seg type="attribution">(I), </seg></emph></rdg><note>La lettre I fait indique la signature de l'auteur de cette partie de l'article. Ici c'est donc la signature de Daubenton</note>
                         <rdg wit="#EY" xml:id="yverdon1">C'est un genre d'arbre, dont il y a un très-grand nombre d'especes, qui différent par leur port, par la couleur, la forme et la saveur de leurs fruits. Ces diverses especes réunies contrasteront davantage, et leurs différences se saisiront plus facilement.</rdg></app>
                 </def>
                 <sense>
                     <app>
                         <rdg wit="#EDA" xml:id="diderot2">Le cerisier se distingue en <emph>bigareautier</emph> &amp; en <emph>merisier</emph>.</rdg>
                         <rdg wit="#EY" xml:id="yverdon2"> Après la description du <emph>cerisier ordinaire</emph> à fruits doux, nous verrons les autres especes; savoir, le <emph>bigarreaudier</emph>, le <emph>bois de Sainte-Lucie</emph> ou <emph>Padas</emph>, le <emph>griottier</emph>, le <emph>guignier</emph>, le <emph>mahaleb</emph>, le <emph>mérisier</emph>, le <emph>ragouminier</emph> ou <emph>néga</emph> ou <emph>minel de Canada</emph>. 
-                                            On pourra voir les autres especes dans l'<ref type="ouvrage">Encyclopédie Œconomique<bibl><author>Fortunato Bartolomeo de Felice</author><title>Encyclopédie Economique ou système général</title><date>1770-1771</date></bibl></ref></rdg></app>
+                                            On pourra voir les autres especes dans l'<ref type="ouvrage">Encyclopédie Œconomique<bibl><author>Fortunato Bartolomeo de Felice, </author><title>Encyclopédie Economique ou système général, </title><date>1770-1771</date></bibl></ref></rdg></app>
                     <app>
                         <rdg wit="#EDA" xml:id="diderot3"><seg xml:id="meme_theme1">Le <emph>bigareautier</emph> a les mêmes feuilles &amp; le même bois que le cerisier : son fruit est quarré, plus ferme, plus croquant, &amp; d'un goût plus agréable, mais moins fondant que la cerise : il est presque blanc, mêlé d'un peu de rouge.</seg></rdg>
                         <rdg wit="#EY" xml:id="yverdon3">Le <emph>cerisier</emph>, <emph><foreign xml:lang="la">cerasus sativa</foreign></emph>, <emph>fructu rotundo</emph>, <emph>rubro</emph> et <emph>acido</emph>, est un arbre dont le tronc ne vient que d'une moyenne grosseur. Il ne s'éleve pas fort haut, et est garni de beaucoup de rameaux fragiles, qui portent des feuilles dentelées à leur bord. Il fleurit des premiers: ses fleurs, qui paroissent avant les autres, ont un éclat charmant pour leur nombre et leur blancheur: elles sont en rose. A la fleur succede un fruit arrondi, rouge lorsqu'il est mûr: sa couleur contraste agréablement avec les feuilles: sa chair qui est succulente, a une saveur, en quelque maniere, vineuse. Ce fruit est aussi sain, qu'il est beau et agréable. Il y a une espece de <emph>cerisier</emph> à fruit blanc, qui n'est pas encore fort commun.
@@ -108,11 +107,11 @@
                         <rdg wit="#EY" xml:id="yverdon4"><seg corresp="#meme_theme1">Le <emph>bigarreaudier</emph>, <emph><foreign xml:lang="la">cerasus carne dura</foreign></emph>, est garni de feuilles plus grandes que celles du <emph>cerisier ordinaire</emph>: ses fruits sont gros, oblongs, approchant en quelque maniere, de la figure d'un cœur: leur chair est blanche et rouge; ce fruit est de difficile digestion. Il est très-sujet à être piqué de vers: son bois est assez semblable à celui du mérisier, et plus dur que celui du <emph>cerisier</emph>.</seg></rdg>
                     </app>
                     <app>
-                        <rdg wit="#EDA" xml:id="diderot5"><seg xml:id="meme_theme3">Le <emph>merisier</emph> est un arbre sauvage.<emph>Voyez</emph><ref type="cross_reference" rend="caps">Merisier</ref>.</seg></rdg>   
+                        <rdg wit="#EDA" xml:id="diderot5"><seg xml:id="meme_theme3">Le <emph>merisier</emph> est un arbre sauvage.<emph>Voyez </emph><ref type="cross_reference" rend="caps">Merisier</ref>.</seg></rdg>   
                         <rdg wit="#EY" xml:id="yverdon5">Le <emph>bois de Sainte-Lucie</emph> est une espece de <emph>cerisier sauvage</emph>, dont le fruit est très-petit, et n'est point mangeable; mais son bois est très-recherché par les ébénistes, à cause de son odeur agréable. Cette espece de <emph>cerisier</emph> se couvre au mois de Mai, de belles grappes de fleurs; ce qui le rend propre à servir de décorations dans les bosquets printaniers.</rdg>
                     </app>
                     <app>
-                        <rdg wit="#EDA" xml:id="diderot6">Le <emph>griottier</emph> a de plus beau fruit que les autres.<emph>Voyez</emph><ref type="cross_reference" rend="caps">Griottier</ref>.</rdg>
+                        <rdg wit="#EDA" xml:id="diderot6">Le <emph>griottier</emph> a de plus beau fruit que les autres.<emph>Voyez </emph><ref type="cross_reference" rend="caps">Griottier</ref>.</rdg>
                         <rdg wit="#EY" xml:id="yverdon6"> Le <emph>griottier</emph>, <emph><foreign xml:lang="la">cerasus sativa fructu majori</foreign></emph>, est un arbre qui differe peu du <emph>cerisier</emph>: il s'éleve moins haut. Ses fleurs sont semblables à celles du <emph>cerisier</emph>; mais il donne de grosses cerises qui sont fermes, plus grosses et plus douces que les autres, tirant un peu sur le noir, et suspendues à une queue plus courte. On les appelle <emph>griottes</emph>. Depuis le tems de Lucullus, on cultive cet arbre dans toute l'Europe.</rdg>
                     </app>
                     <app>
