@@ -51,7 +51,7 @@
     </xsl:template>
     
     <xsl:template match="tei:rdg[@source='#Ed_DeFelice']">
-        <span class="variation" data-variant="{normalize-space(.)}"><xsl:apply-templates/></span>
+        <span class="variation"><xsl:apply-templates/></span>
     </xsl:template>
     
     <xsl:template match="tei:standOff//tei:p">
