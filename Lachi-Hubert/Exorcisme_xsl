@@ -11,12 +11,13 @@
                 <style>
                     .variation {
                     color: transparent;
-                    transition: color 0.2s;
+                    font-size: 0.4em;
+                    transition: color 0.2s, font-size 0.2s;
                     }
                     .variation:hover {
                     color: red;
+                    font-size: 1em;
                     }
-                    
                 </style>
             </head>
             <body>
