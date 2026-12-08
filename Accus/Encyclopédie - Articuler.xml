@@ -1,206 +1,204 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
-	<teiHeader>
-		<fileDesc>
-			<titleStmt>
-				<title>ARTICULER, en style de Palais, vol. I (1751), p. 740a</title>
-				<author>Toussaint</author>
-				<author>Landois</author>
-			</titleStmt>
-			<publicationStmt><authority>M. Accus</authority></publicationStmt>
-			<sourceDesc>
-				<bibl>Encyclopédie de
-					<editor>Toussaint</editor>
-					et
-					<editor>Landois</editor>
-					numérisée par
-					<editor>ENCCRE<link target="https://enccre.academie-sciences.fr/encyclopedie/page/v1-p812/"></link></editor>
-				<date>1751</date></bibl>
-				<bibl>Encyclopédie d'Yverdon</bibl>
-            <listWit>
-                <witness xml:id="Enccre">
-                    Texte source issu de l'encyclopédie Enccre.
-                </witness>
-                <witness xml:id="Yverdon">
-                    Version du texte source issu de l'encyclopédie d'Yverdon.
-                </witness>
-            </listWit>
-			</sourceDesc>
-		</fileDesc>
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>ARTICULER, en style de Palais, vol. I (1751), p. 740a</title>
+                <author>Toussaint</author>
+                <author>Landois</author>
+            </titleStmt>
+            <publicationStmt><authority>M. Accus</authority></publicationStmt>
+            <sourceDesc>
+                <bibl>Encyclopédie de
+                    <editor>Toussaint</editor>
+                    et
+                    <editor>Landois</editor>
+                    numérisée par
+                    <editor>ENCCRE<link target="https://enccre.academie-sciences.fr/encyclopedie/page/v1-p812/"></link></editor>
+                    <date>1751</date></bibl>
+                <bibl>Encyclopédie d'Yverdon</bibl>
+                <listWit>
+                    <witness xml:id="Enccre">
+                        Texte source issu de l'encyclopédie Enccre.
+                    </witness>
+                    <witness xml:id="Yverdon">
+                        Version du texte source issu de l'encyclopédie d'Yverdon.
+                    </witness>
+                </listWit>
+            </sourceDesc>
+        </fileDesc>
+        
+        <encodingDesc>
+            <projectDesc>
+                <p>Encodage d'un article d'encyclopédie dans le cadre du cours xml/tei, afin de s'entraîner à la numérisation de textes.</p>
+            </projectDesc>
+            <editorialDecl>
+                <p>L'orthographe ainsi que la ponctuation des textes sources ont été conservées.
+                    L'article présente la définition du verbe articuler avec ses deux sens, ainsi que la définition du mot artifice.
+                </p>
+                <p>Ajout de la version de l'encyclopédie d'Yverdon afin de la comparer avec le texte source issu de l'Encyclopédie numérisée d'Enccre.
+                    Application des balises "lem" pour le texte source d'ENCCRE et "rdg" pour la version d'Yverdon. 
+                    Avec ces balises, nous savons exactement ce qui était présent dans le texte source et les différences entre les deux versions, 
+                    cela facilite la compréhension de l'encodage. Utilisation de l'attribut wit afin de distinguer la version de d'Enccre et celle d'Yverdon.
+                </p>
+                <p>Les variantes ont été encodées au plus près des différences entre les deux versions. Justement, certains passages présents uniquement dans la version d'Yverdon
+                    sont encodés à l'aide de l'élément "rdg", sans élément "lem", afin de signaler leur absence dans le texte de référence d'Enccre.</p>
+            </editorialDecl>
+        </encodingDesc>
+        <profileDesc>
+            <langUsage><language ident="fr">Français</language></langUsage>
+        </profileDesc>
+        <revisionDesc>
+            <change n="1" when="2026-10-19">Le TEI Header a été complété.</change>
+            <change n="2" when="2026-10-19">Les éléments d'encodage d'un article d'encyclopédie ont été ajoutés.</change>
+            <change n="3" when="2026-10-30">Les éléments d'ecnodage de l'article d'Yverdon ont été ajoutés.</change>
+            <change n="4" when="2026-10-30">Les éléments "lem" et "rdg" ont été ajoutées pour faciliter la compréhension de l'encodage entre le texte source et la version d'Yverdon.</change>
+            <change n="5" when="2026-11-30">Ségmentation plus précise des variantes entre les versions d'Enccre et de Yverdon, notamment au niveau de la ponctuation et de l'emploi de l'esperluette.
+                Et modification de l'editorialDecs.</change>
+        </revisionDesc>
+    </teiHeader>
     
-		<encodingDesc>
-			<projectDesc>
-				<p>Encodage d'un article d'encyclopédie dans le cadre du cours xml/tei, afin de s'entraîner à la numérisation de textes.</p>
-			</projectDesc>
-			<editorialDecl>
-			    <p>L'orthographe ainsi que la ponctuation des textes sources ont été conservées.
-       			L'article présente la définition du verbe articuler avec ses deux sens, ainsi que la définition du mot artifice.
-   				</p>
-				<p>Ajout de la version de l'encyclopédie d'Yverdon afin de la comparer avec le texte source issu de l'Encyclopédie numérisée d'Enccre.
-                Application des balises "lem" pour le texte source d'ENCCRE et "rdg" pour la version d'Yverdon. 
-                Avec ces balises, nous savons exactement ce qui était présent dans le texte source et les différences entre les deux versions, 
-				cela facilite la compréhension de l'encodage. Utilisation de l'attribut wit afin de distinguer la version de d'Enccre et celle d'Yverdon.
-				</p>
-				<p>Les variantes ont été encodées au plus près des différences entre les deux versions. Justement, certains passages présents uniquement dans la version d'Yverdon
-    			sont encodés à l'aide de l'élément "rdg", sans élément "lem", afin de signaler leur absence dans le texte de référence d'Enccre.</p>
-			</editorialDecl>
-		</encodingDesc>
-		<profileDesc>
-			<langUsage><language ident="fr">Français</language></langUsage>
-		</profileDesc>
-		<revisionDesc>
-			<change n="1" when="2026-10-19">Le TEI Header a été complété.</change>
-			<change n="2" when="2026-10-19">Les éléments d'encodage d'un article d'encyclopédie ont été ajoutés.</change>
-			<change n="3" when="2026-10-30">Les éléments d'ecnodage de l'article d'Yverdon ont été ajoutés.</change>
-			<change n="4" when="2026-10-30">Les éléments "lem" et "rdg" ont été ajoutées pour faciliter la compréhension de l'encodage entre le texte source et la version d'Yverdon.</change>
-			<change n="5" when="2026-11-30">Ségmentation plus précise des variantes entre les versions d'Enccre et de Yverdon, notamment au niveau de la ponctuation et de l'emploi de l'esperluette.
-			Et modification de l'editorialDecs.</change>
-		</revisionDesc>
-	</teiHeader>
-
-	<text>
-		<body>
-			<entry xml:id="articuler">
-				<form><orth>ARTICULER</orth></form>
-				<gramGrp><gram>Gramm.</gram></gramGrp>
-
-				<app>
-					<rdg wit="#Yverdon">
-							<def>
-								c'est prononcer distinctement les Syllabes et les mots. Ainsi les sons de la voix humaine sont des sons différens, variés, mais liés entr'eux de telle sorte qu'ils forment des mots. On dit d'un homme qu'il
-								<hi rend="italic">articule</hi>
-								bien, c'est-à-dire, qu'il marque distinctement les syllabes et les mots. Les animaux n'
-								<hi rend="italic">articulent</hi>
-								pas comme nous le son de leur voix. Il y a quelques oiseaux auxquels on apprend à
-								<hi rend="italic">articuler</hi>
-								certains mots : tels sont le perroquet, la pie, le moineau, et quelques autres.
-							</def>
-					</rdg>
-				</app>
-			</entry>
-
-			<entry xml:id="articuler-1">
-				<form><orth>ARTICULER</orth></form>
-				<gramGrp><pos>v.</pos> <gram type="subc">act.</gram></gramGrp>
-				<sense>
-					<p>
-						<app>
-							<lem wit="#Enccre">
-                                <usg type="domain">en style de Palais</usg>,
+    <text>
+        <body>
+            <entry xml:id="articuler">
+                <form><orth>ARTICULER</orth></form>
+                <gramGrp><gram>Gramm.</gram></gramGrp>
+                
+                <app>
+                    <rdg wit="#Yverdon">
+                            c'est prononcer distinctement les Syllabes et les mots. Ainsi les sons de la voix humaine sont des sons différens, variés, mais liés entr'eux de telle sorte qu'ils forment des mots. On dit d'un homme qu'il
+                            <hi rend="italic">articule</hi>
+                            bien, c'est-à-dire, qu'il marque distinctement les syllabes et les mots. Les animaux n'
+                            <hi rend="italic">articulent</hi>
+                            pas comme nous le son de leur voix. Il y a quelques oiseaux auxquels on apprend à
+                            <hi rend="italic">articuler</hi>
+                            certains mots : tels sont le perroquet, la pie, le moineau, et quelques autres.
+                    </rdg>
+                </app>
+            </entry>
+            
+            <entry xml:id="articuler-1">
+                <form><orth>ARTICULER</orth></form>
+                <gramGrp><pos>v.</pos> <gram type="subc">act.</gram></gramGrp>
+                <sense>
+                        <app>
+                            <lem wit="#Enccre">
+                                <seg type="domain">en style de Palais</seg>,
                             </lem>
-							<rdg wit="#Yverdon">
-								<usg type="domain">terme de<hi rend="italic">Pratique</hi></usg>,
-							</rdg>
-						</app>
-					</p>
-					<def>signifie avancer formellement, mettre en fait.</def>
-				</sense>
-			</entry>
-
-			<entry xml:id="articuler-2">
-				<form><orth>Articuler</orth></form>
-				<gramGrp><pos>v.</pos> <gram type="subc">act.</gram></gramGrp>
-				<sense>
-					<def>
-						<app>
+                            <rdg wit="#Yverdon">
+                                <seg type="domain">terme de<hi rend="italic">Pratique</hi></seg>,
+                            </rdg>
+                        </app>
+                    
+                    <def>signifie avancer formellement, mettre en fait.</def>
+                </sense>
+                    
+            </entry>
+            
+            <entry xml:id="articuler-2">
+                <form><orth>Articuler</orth></form>
+                <gramGrp><pos>v.</pos> <gram type="subc">act.</gram></gramGrp>
+                <sense>
+                    <def>
+                        <app>
                             <lem wit="#Enccre">On dit,</lem> 
                             <rdg wit="#Yverdon">On dit</rdg>
                         </app>
-
-						<app>
-							<lem wit="#Enccre">
-								<usg type="domain" rend="italic">en Peinture</usg>
-								<hi rend="italic">&amp; en Sculpture</hi> 
-							</lem>
-							<rdg wit="#Yverdon">
-								en
-								<hi rend="italic">Peinture</hi>
-								et en
-								<hi rend="italic">Sculpture</hi>
-							</rdg>
-						</app>
-					, que les parties d'une figure, d'un animal,
-
-					<app>
-						<lem wit="#Enccre"><hi rend="italic">&amp;c.</hi></lem>
-						<rdg wit="#Yverdon">etc.</rdg>
-					</app>
-
-					sont bien
-					<hi rend="italic">articulées</hi>
-					lorsqu'elles sont bien prononcées,
-
-					c'est-à-dire<app> 
-						<lem wit="#Enccre"></lem>
-						<rdg wit="#Yverdon">,</rdg>
-					</app>que tout y est certain,
-					<app>
-						<lem wit="#Enccre">&amp;</lem>
-						<rdg wit="#Yverdon">et</rdg>
-					</app>non exprimé.
-
-					d'une maniere équivoque. Il faut
-					<hi rend="italic">articuler</hi> 
-                    ces parties ; cette figure
-					<hi rend="italic">articule</hi> 
-                    bien.
-				</def>
-			</sense>
-		</entry>
-
-		<entry xml:id="artifice">
-			<form> <orth>ARTIFICE</orth> </form>
-			<gramGrp> <pos>s.</pos> <gram type="subc">m.</gram> </gramGrp>
-
-			<def>
-				<p n="1">
-					Ce mot se dit des feux qui se font avec art, soit pour le divertissement, soit pour la guerre.
-					<hi rend="italic">Voyez</hi>
-					<ref type="crossRef" target="https://enccre.academie-sciences.fr/encyclopedie/article/v13-1468-0/">Pyrotechnie</ref>.
-				</p>
-
-				<p n="2">
-					Pour travailler aux
-					<hi rend="italic">artifices</hi>, il faut avoir certaines commodités, 
-                    qu'on ne trouve pas indifféremment dans toutes les maisons. 
-                    Premierement, le grand bruit qu'on est obligé de faire pour charger les fusées volantes à grands coups de maillet, 
-                    réitérés pendant <note type="orthographe" place="in line"><orth>long-tems</orth>Ancienne orthographe de l'adverbe lonngtemps.</note>, demande une petite chambre sur terre ferme qui en amortisse le retentissement : 
-                    par la même raison, à peu près, qu'on place ainsi les enclumes des forgerons, auxquels on peut comparer les <note type="explication" place="in line"><objet>billots</objet>Gros bloc de bois ou de métal compact façonné pour préésenter une surface plane à hauteur d'appui.</note> de bois, 
-                    sur lesquels on pose les moules ou culots des fusées pour les charger. 
-                    Le même billot doit aussi servir de base aux mortiers de fonte destinés à piler les matieres dures.
-				</p>
-
-				<p n="3">
-					Il faut de plus avoir en lieu sec une chambre séparée de celle qu'on habite, 
-                    pour y faire les ouvrages moins bruyans ; comme broyer, tamiser &amp; mêler les matieres, 
-                    faire les cartouches, les étrangler, faire les <note type="explication" place="in line"><objet>étoupilles</objet>Dispositif ou composant pyrotechnique servant à déclancher l'inflammation d'un explosif.</note> &amp; les petits
-					<hi rend="italic">artifices</hi>. Il convient d'avoir dans celle-ci un poële à l'allemande, 
-                    auquel on met le feu par une chambre voisine, sur-tout si l'on est obligé de travailler l'hyver, 
-                    ou de coller &amp; faire sécher les cartouches pendant les tems humides.
-				</p>
-
-				<p n="4">
-					On doit ménager dans cet attelier un petit coin bien fermé, 
-                    pour y mettre la poudre &amp; les matieres combustibles, 
-                    qu'il faut conserver dans des barils &amp; des coffres bien fermés, 
-                    ou si l'on veut dans des pots de terre vernissés, couverts d'un linge, 
-                    &amp; par-dessus d'un couvercle de bois, qui en le pressant, 
-                    bouche le passage de l'air extérieur qui ne doit pas y entrer, 
-                    si l'on veut les conserver long-tems sans altération.
-				</p>
-
-				<p n="5">
-					Malgré ces précautions, on doit éviter d'y travailler de nuit à la chandelle, crainte d'incendie.
-				</p>
-
-				<p n="6">
-					Le principal meuble de cet attelier est une table de bois dur de deux ou trois piés en quarré, 
-                    garnie d'une tringle arrondie débordant d'un pouce au-dessus, 
-                    pour y broyer la poudre &amp; le charbon, sans que la poussiere se répande par les bords. 
-                    Pour cet effet on se sert d'une <note type="explication" place="in line"><objet>maulette ou paumette de bois dur</objet>Plus courament appelé paumelle de bois et qui permeet la rotation d'une porte ou d'une fenêtre fabriqué dans un bois dur.</note> de bois dur, faite à peu près comme une mollette à broyer les couleurs.
-				</p>
-			</def>
-		</entry>
-	</body>
-</text>
+                        
+                        <app>
+                            <lem wit="#Enccre">
+                                <seg type="domain" rend="italic">en Peinture</seg>
+                                <hi rend="italic">&amp; en Sculpture</hi> 
+                            </lem>
+                            <rdg wit="#Yverdon">
+                                en
+                                <hi rend="italic">Peinture</hi>
+                                et en
+                                <hi rend="italic">Sculpture</hi>
+                            </rdg>
+                        </app>
+                        , que les parties d'une figure, d'un animal,
+                        
+                        <app>
+                            <lem wit="#Enccre"><hi rend="italic">&amp;c.</hi></lem>
+                            <rdg wit="#Yverdon">etc.</rdg>
+                        </app>
+                        
+                        sont bien
+                        <hi rend="italic">articulées</hi>
+                        lorsqu'elles sont bien prononcées,
+                        
+                        c'est-à-dire<app> 
+                            <lem wit="#Enccre"></lem>
+                            <rdg wit="#Yverdon">,</rdg>
+                        </app>que tout y est certain,
+                        <app>
+                            <lem wit="#Enccre">&amp;</lem>
+                            <rdg wit="#Yverdon">et</rdg>
+                        </app>non exprimé.
+                        
+                        d'une maniere équivoque. Il faut
+                        <hi rend="italic">articuler</hi> 
+                        ces parties ; cette figure
+                        <hi rend="italic">articule</hi> 
+                        bien.
+                    </def>
+                </sense>
+            </entry>
+            
+            <entry xml:id="artifice">
+                <form> <orth>ARTIFICE</orth> </form>
+                <gramGrp> <pos>s.</pos> <gram type="subc">m.</gram> </gramGrp>
+                
+                <sense>
+                    <def n="1">
+                        Ce mot se dit des feux qui se font avec art, soit pour le divertissement, soit pour la guerre.
+                        <hi rend="italic">Voyez</hi>
+                        <ref type="crossRef" target="https://enccre.academie-sciences.fr/encyclopedie/article/v13-1468-0/">Pyrotechnie</ref>.
+                    </def>
+                    
+                    <def n="2">
+                        Pour travailler aux
+                        <hi rend="italic">artifices</hi>, il faut avoir certaines commodités, 
+                        qu'on ne trouve pas indifféremment dans toutes les maisons. 
+                        Premierement, le grand bruit qu'on est obligé de faire pour charger les fusées volantes à grands coups de maillet, 
+                        réitérés pendant <note type="orthographe" place="in line"><term>long-tems</term>Ancienne orthographe de l'adverbe lonngtemps.</note>, demande une petite chambre sur terre ferme qui en amortisse le retentissement : 
+                        par la même raison, à peu près, qu'on place ainsi les enclumes des forgerons, auxquels on peut comparer les <note type="explication" place="in line"><term>billots</term>Gros bloc de bois ou de métal compact façonné pour préésenter une surface plane à hauteur d'appui.</note> de bois, 
+                        sur lesquels on pose les moules ou culots des fusées pour les charger. 
+                        Le même billot doit aussi servir de base aux mortiers de fonte destinés à piler les matieres dures.
+                    </def>
+                    
+                    <def n="3">
+                        Il faut de plus avoir en lieu sec une chambre séparée de celle qu'on habite, 
+                        pour y faire les ouvrages moins bruyans ; comme broyer, tamiser &amp; mêler les matieres, 
+                        faire les cartouches, les étrangler, faire les <note type="explication" place="in line"><term>étoupilles</term>Dispositif ou composant pyrotechnique servant à déclancher l'inflammation d'un explosif.</note> &amp; les petits
+                        <hi rend="italic">artifices</hi>. Il convient d'avoir dans celle-ci un poële à l'allemande, 
+                        auquel on met le feu par une chambre voisine, sur-tout si l'on est obligé de travailler l'hyver, 
+                        ou de coller &amp; faire sécher les cartouches pendant les tems humides.
+                    </def>
+                    
+                    <def n="4">
+                        On doit ménager dans cet attelier un petit coin bien fermé, 
+                        pour y mettre la poudre &amp; les matieres combustibles, 
+                        qu'il faut conserver dans des barils &amp; des coffres bien fermés, 
+                        ou si l'on veut dans des pots de terre vernissés, couverts d'un linge, 
+                        &amp; par-dessus d'un couvercle de bois, qui en le pressant, 
+                        bouche le passage de l'air extérieur qui ne doit pas y entrer, 
+                        si l'on veut les conserver long-tems sans altération.
+                    </def>
+                    
+                    <def n="5">
+                        Malgré ces précautions, on doit éviter d'y travailler de nuit à la chandelle, crainte d'incendie.
+                    </def>
+                    
+                    <def n="6">
+                        Le principal meuble de cet attelier est une table de bois dur de deux ou trois piés en quarré, 
+                        garnie d'une tringle arrondie débordant d'un pouce au-dessus, 
+                        pour y broyer la poudre &amp; le charbon, sans que la poussiere se répande par les bords. 
+                        Pour cet effet on se sert d'une <note type="explication" place="in line"><term>maulette ou paumette de bois dur</term>Plus courament appelé paumelle de bois et qui permeet la rotation d'une porte ou d'une fenêtre fabriqué dans un bois dur.</note> de bois dur, faite à peu près comme une mollette à broyer les couleurs.
+                    </def>
+                </sense>
+            </entry>
+        </body>
+    </text>
 </TEI>
