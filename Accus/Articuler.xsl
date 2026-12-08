@@ -20,7 +20,7 @@
     </xsl:template>
     
     <xsl:template match="tei:rdg">
-        <font color="red"><xsl:apply-templates/></font>
+        <div><font color="red"><xsl:apply-templates/></font></div> 
     </xsl:template>
     
     <xsl:template match="tei:title">
