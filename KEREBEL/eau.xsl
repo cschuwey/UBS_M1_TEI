@@ -8,23 +8,38 @@
   
  <xsl:template match="tei:TEI">
         <html>
-            <head></head>
+            <head>
+                  <title> Notices sur l'eau </title>
+            </head>
             <body>
+                  <h1> EAU </h1>
                  <xsl:apply-templates select="tei:text/tei:body"/>  
             </body>
         </html>    
     </xsl:template>
-  
-    <xsl:template match="tei:lem[tei:p]">
+     
+   <xsl:template match="tei:p">
+        <p>
+             <xsl:apply-templates/>
+        </p>
+    </xsl:template>
+
+    <xsl:template match="tei:lem">
         <span style="color:green">
              <xsl:apply-templates/>
         </span>
     </xsl:template>
 
-      <xsl:template match="tei:rdg[tei:p]">
+      <xsl:template match="tei:rdg">
         <span style="color:purple">
              <xsl:apply-templates/>
         </span>
       </xsl:template>
+
+      <xsl:template match="tei:note">
+        <span style="color:orange">
+             <xsl:apply-templates/>
+        </span>
+    </xsl:template>
     
 </xsl:stylesheet>
