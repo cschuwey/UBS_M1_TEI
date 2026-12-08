@@ -27,6 +27,9 @@
     <xsl:template match="tei:head">  
         <p><justifytext><xsl:apply-templates/></justifytext></p>
     </xsl:template>
-    
+
+
+    <!-- Monsieur, je sais que le travail est incomplet, cependant je n'arrive pas à appliquer les changements que j'effectue sur Oxygen. 
+    J'ai demandée de l'aide à plusieurs étudiants qui n'ont pas réussi à m'aider. Puet importe ce que je fais, l'affichage reste inchangé.  --> 
     
     </xsl:stylesheet>
