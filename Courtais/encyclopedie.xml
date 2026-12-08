@@ -63,6 +63,7 @@
                 <change when="2026-10-20">Encodage détaillé de l'article avec la référence ENCCRE et travail sur le teiHeader</change>
                 <change when="2026-10-30">Correction sur le travail passé et intégration de la deuxième ressource encyclopédique</change>
                 <change when="2026-11-08"> Essai d'encodage de notes </change>
+                <change when="2026-12-08"> Réalisation d'un fichier xsl coorect faisant apparaître le titre, la définition et les deux versions dans des couleurs différentes. </change>
         
             </listChange>
         </revisionDesc>
@@ -103,7 +104,7 @@
                  </app>
                      que celles qui font périr leurs enfans par le fer ou autrement après leur accouchement.</p>
             
-           <p><seg>La loi de Moïse<note n="1" type="historical" place="margin">C'est une référence religieuse, montrant la place importante de la religion dans les débats de société à cette époque</note></seg>distinguoit; si l'enfant dont la femme se faisoit avortern étoit formé, ou
+           <p><seg>La loi de Moïse <note n="1" type="historical" place="margin">C'est une référence religieuse, montrant la place importante de la religion dans les débats de société à cette époque</note></seg>distinguoit; si l'enfant dont la femme se faisoit avortern étoit formé, ou
                 <app>
                     <rdg source="#encyclopédie1751">vivant &amp; animé,</rdg>
                     <rdg source="#encyclopédie1770">vivant ou animé,</rdg>
