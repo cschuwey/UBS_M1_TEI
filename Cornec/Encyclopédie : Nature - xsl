@@ -51,7 +51,7 @@
         <p><font color="green"><span style="font-family: Henny Penny;"><center><xsl:apply-templates/></center></span></font></p>
     </xsl:template>
     <xsl:template match="tei:listBibl//tei:title">
-        <h1 style="font-size:36pt"><span style="font-family: Comic Sans MS;"><center><xsl:apply-templates/></center></span></h1>
+        <hr/><h1 style="font-size:36pt"><span style="font-family: Comic Sans MS;"><center><xsl:apply-templates/></center></span></h1>
     </xsl:template>
     <xsl:template match="tei:rdg">
         <p><font color="purple"><justifytext><xsl:apply-templates/></justifytext></font></p>
