@@ -3,7 +3,6 @@
     xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:tei="http://www.tei-c.org/ns/1.0"
     exclude-result-prefixes="xs" version="2.0">
 
-
 <xsl:template match="tei:teiHeader">
     <xsl:apply-templates></xsl:apply-templates>
 </xsl:template>
@@ -12,11 +11,24 @@
         <html>
             <head/>
             <body>
+                <xsl:apply-templates select="tei:text/tei:body/tei:entry"/>
                 <xsl:apply-templates select="tei:text/tei:body/tei:p"/>
                 <xsl:apply-templates select="tei:text/tei:body/tei:xr"/>
             </body>
         </html>
     </xsl:template>
+
+<xsl:template match="tei:entry">
+    <p>
+        <strong>
+            <xsl:apply-templates select="tei:form/tei:orth"/>
+        </strong>
+        :
+        <em>
+            <xsl:apply-templates select="tei:sense/tei:def"/>
+        </em>
+    <p>
+</xsl:template>
     
     <xsl:template match="tei:p">
         <p><xsl:apply-templates/></p>
