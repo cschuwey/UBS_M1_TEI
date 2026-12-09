@@ -17,7 +17,7 @@
 
      <!-- Mot Abeille -->
     <xsl:template match="tei:orth">
-    <span style="font-weight: bold;text-transform: uppercase; background-color: yellow; font-size: 16pt;">
+    <span style="font-weight: bold;text-transform: uppercase; background-color: yellow; font-size: 16pt">
         <xsl:value-of select="text()[1]"/>
     </span>
     <xsl:apply-templates select="tei:app"/>
@@ -46,7 +46,7 @@
 
 <!-- Note critique -->
     <xsl:template match="tei:note">
-        <div style="display:block; font-size:12pt; font-weight:normal; color: grey">
+        <div style="display:block; font-size:12pt; font-weight:normal; color: grey; margin-bottom: 20px">
             <xsl:apply-templates/>
         </div>
     </xsl:template>
@@ -70,4 +70,12 @@
         <xsl:apply-templates/>
       </span>
     </xsl:template>
+
+<!-- Paragraphe -->
+    <xsl:template match="tei:div">
+      <div style="margin-bottom: 20px;">
+        <xsl:apply-templates/>
+      </div>
+    </xsl:template>
+
 </xsl:stylesheet>
