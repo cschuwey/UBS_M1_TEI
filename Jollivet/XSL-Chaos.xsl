@@ -20,7 +20,6 @@ body {text-align: center;}
         .lem, .rdg {
             width: 50%;
             padding: 10px;
-            box-sizing: border-box;
         }
 
         .lem {
@@ -28,17 +27,41 @@ body {text-align: center;}
             opacity: 0.7;
         }
 
+h1 { text-align: center; background-color:darkblue; color:white;
+
+}
+
+h2 {text-align:justify-left; color:darkblue;}
         .rdg {
             opacity: 0.6;
         }
+        
     </style>
 </head>
+
 <body>
-   <span style="align-items:center; justify-content:center;"> <xsl:apply-templates select="tei:text"/></span>
+   
+    <xsl:apply-templates select="tei:text"/>
+   <xsl:apply-templates select="//tei:note"/>
+  
+   
 </body>
 </html>
 </xsl:template>
 
+<xsl:template match="tei:text">
+<span style="align-items:center; justify-content:center;"><xsl:apply-templates/></span>
+  </xsl:template>
+
+
+<xsl:template match="//tei:front">
+<div class="front">
+<h1><xsl:apply-templates/></h1></div>
+</xsl:template>
+
+<xsl:template match="//tei:orth">
+<h2><xsl:apply-templates/></h2>
+</xsl:template>
 
 <xsl:template match="tei:app">
     <div class="app">
@@ -68,8 +91,9 @@ body {text-align: center;}
 
 <xsl:template match="tei:note">
     <sup>
-        <xsl:number level="any" count="tei:note"/>
-    </sup>
+       <span style="color:blue"> <xsl:number level="any" count="tei:note"/></span></sup>
+    <sup> <span style="color:blue"> <br/> <xsl:apply-templates/></span></sup>
+    
 </xsl:template>
 
 </xsl:stylesheet>
