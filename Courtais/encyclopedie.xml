@@ -12,38 +12,38 @@
             </publicationStmt>
             <sourceDesc>
                 <listBibl>
-               
-                    <bibl xml:id="encyclopédie1751">
-                    <author xml:id="Diderot"><surname>Diderot</surname>, <forename>Denis</forename></author>
-                    <author xml:id="DAlembert"><surname> Le Rond D'Alembert</surname>, <forename>Jean</forename></author>
                     
-                    <title level="m">Encyclopédie ou Dictionnaire raisonnée des sciences, des arts et des métiers</title>
-                 
+                    <bibl xml:id="encyclopédie1751">
+                        <author xml:id="Diderot"><surname>Diderot</surname>, <forename>Denis</forename></author>
+                        <author xml:id="DAlembert"><surname> Le Rond D'Alembert</surname>, <forename>Jean</forename></author>
+                        
+                        <title level="m">Encyclopédie ou Dictionnaire raisonnée des sciences, des arts et des métiers</title>
+                        
                         <publisher>A. Le Breton</publisher>
                         <publisher>A-C. Briasson</publisher>
                         <publisher>M_A. David</publisher>
                         <publisher>L. Durand</publisher>
                         <pubPlace>Paris</pubPlace>
-                      
+                        
                         <date when="1751">de 1751 à 1772</date>
-              
-                    <editor>version numérique : ENCCRE <link target="https://enccre.academie-sciences.fr/encyclopedie/article/v8-2389-0/?query=infanticide"></link></editor>
-                </bibl>
-
-                <bibl xml:id="encyclopédie1770">
-                    <author xml:id="Fortunato"><surname>De Felice</surname>, <forename>Fortunato Bartolomeo</forename></author>
-            
-                    <title level="m">Encyclopédie ou dictionnaire universel raisonné des connaissances humaines</title>
-                 
+                        
+                        <editor>version numérique : ENCCRE <link target="https://enccre.academie-sciences.fr/encyclopedie/article/v8-2389-0/?query=infanticide"></link></editor>
+                    </bibl>
+                    
+                    <bibl xml:id="encyclopédie1770">
+                        <author xml:id="Fortunato"><surname>De Felice</surname>, <forename>Fortunato Bartolomeo</forename></author>
+                        
+                        <title level="m">Encyclopédie ou dictionnaire universel raisonné des connaissances humaines</title>
+                        
                         <publisher>Fortunato Bartolomeo De Felice</publisher>
                         <pubPlace>Yverdon</pubPlace>
-                                            
-                      
+                        
+                        
                         <date when="1770">de 1770 à 1780</date>
-              
-                    <editor>version numérique : encyclopédie d'Yverdon</editor>
-                     <!-- ici pas de lien car la référence a été transmise par mail -->
-                </bibl>
+                        
+                        <editor>version numérique : encyclopédie d'Yverdon</editor>
+                        <!-- ici pas de lien car la référence a été transmise par mail -->
+                    </bibl>
                 </listBibl>  
             </sourceDesc>
         </fileDesc>
@@ -54,7 +54,7 @@
                 <p> L'élément app est intégrer dans le texte afin de présenter les deux versions existantes.</p>
                 <p> J'ai choisi la méthode rdg/rdg, car pour moi les deux textes sont distincts et il n'y a pas de premiere version, même si le lem/rdg pourrait convenir au vu du grand nombre de similitudes dans les deux ressources.</p>
                 <p> j'ai choisi la balise source car elle revoit à mes références citées dans la listBibl</p>
-                </editorialDecl>
+            </editorialDecl>
         </encodingDesc>
         <profileDesc></profileDesc>
         <revisionDesc>
@@ -64,52 +64,52 @@
                 <change when="2026-10-30">Correction sur le travail passé et intégration de la deuxième ressource encyclopédique</change>
                 <change when="2026-11-08"> Essai d'encodage de notes </change>
                 <change when="2026-12-08"> Réalisation d'un fichier xsl coorect faisant apparaître le titre, la définition et les deux versions dans des couleurs différentes. </change>
-        
+                
             </listChange>
         </revisionDesc>
     </teiHeader>
-
-<text>
-    <body> 
-
-       <head>Français</head>
-    <entry>
-        <form>
-            <orth>Infanticide</orth>
-        </form>
-        <gramGrp>
-            <pos>substantif</pos>
-            <gen>masculin</gen>
-        </gramGrp>
-        <sense>
-            <def>est le crime de celui ou celle qui procure la mort à son enfant.</def>
-        </sense>
-    </entry>
-
-        <p>Tout homme qui tue en général méritant la mort, à plus forte raison celui qui tue son enfant, une telle action faisant frémir la nature.</p>
+    
+    <text>
+        <body> 
+            
+            <head>Français</head>
+            <entry>
+                <form>
+                    <orth>Infanticide</orth>
+                </form>
+                <gramGrp>
+                    <pos>substantif</pos>
+                    <gen>masculin</gen>
+                </gramGrp>
+                <sense>
+                    <def>est le crime de celui ou celle qui procure la mort à son enfant.</def>
+                </sense>
+            </entry>
+            
+            <p>Tout homme qui tue en général méritant la mort, à plus forte raison celui qui tue son enfant, une telle action faisant frémir la nature.</p>
             <p>Les femmes 
                 <app>
-                 <rdg source="#encyclopédie1751">&amp; filles </rdg>
+                    <rdg source="#encyclopédie1751">&amp; filles </rdg>
                     <rdg source="#encyclopédie1770"> et filles </rdg>
-                    </app>
-                    qui font périr leur fruit durant leur grossesse par l’avortement, soit par des breuvages
-                 <app>
-                     <rdg source="#encyclopédie1751">&amp; autres</rdg>
-                     <rdg source="#encyclopédie1770"> et autres</rdg>
-                 </app>
-                        mauvaises voies, commettent  
-                 <app>    
+                </app>
+                qui font périr leur fruit durant leur grossesse par l’avortement, soit par des breuvages
+                <app>
+                    <rdg source="#encyclopédie1751">&amp; autres</rdg>
+                    <rdg source="#encyclopédie1770"> et autres</rdg>
+                </app>
+                mauvaises voies, commettent  
+                <app>    
                     <rdg source="#encyclopédie1751"> aussi bien un infanticide,</rdg>
-                     <rdg source="#encyclopédie1770"> aussi-bien un <hi rend="italic"> infanticide</hi>,</rdg>
-                 </app>
-                     que celles qui font périr leurs enfans par le fer ou autrement après leur accouchement.</p>
+                    <rdg source="#encyclopédie1770"> aussi-bien un <hi rend="italic"> infanticide</hi>,</rdg>
+                </app>
+                que celles qui font périr leurs enfans par le fer ou autrement après leur accouchement.</p>
             
-           <p><seg>La loi de Moïse <note n="1" type="historical" place="margin">C'est une référence religieuse, montrant la place importante de la religion dans les débats de société à cette époque</note></seg>distinguoit; si l'enfant dont la femme se faisoit avortern étoit formé, ou
+            <p><seg>La loi de Moïse <note n="1" type="historical" place="margin">C'est une référence religieuse, montrant la place importante de la religion dans les débats de société à cette époque</note></seg>distinguoit; si l'enfant dont la femme se faisoit avortern étoit formé, ou
                 <app>
                     <rdg source="#encyclopédie1751">vivant &amp; animé,</rdg>
                     <rdg source="#encyclopédie1770">vivant ou animé,</rdg>
                 </app>
-                    elle <seg>étoit<note n="2" type="gloss">ici signifie "était" dans un ancien</note></seg> punie de mort ; s’il n’étoit point encore animé, la loi ne prononçoit point de peine 
+                elle <seg>étoit<note n="2" type="gloss">ici signifie "était" dans un ancien</note></seg> punie de mort ; s’il n’étoit point encore animé, la loi ne prononçoit point de peine 
                 <app>
                     <rdg source="#encyclopédie1751">contre elle.</rdg>
                     <rdg source="#encyclopédie1770">contr'elle.</rdg>
@@ -120,18 +120,18 @@
                 <app>
                     <rdg source="#encyclopédie1751">qui défaisoient</rdg>
                     <rdg source="#encyclopédie1770">qui se défaisoient de</rdg>
-                    </app>
-                    leur fruit, étant corrompues par argent, 
+                </app>
+                leur fruit, étant corrompues par argent, 
                 <app>
                     <rdg source="#encyclopédie1751">&amp; celles</rdg>
                     <rdg source="#encyclopédie1770">et celles</rdg>
                 </app>
-                    qui le commettoient par haine 
+                qui le commettoient par haine 
                 <app>
                     <rdg source="#encyclopédie1751">&amp; aversion </rdg>
                     <rdg source="#encyclopédie1770">et aversion </rdg>
                 </app>
-                        contre leur mari, ou par 
+                contre leur mari, ou par 
                 <app>
                     <rdg source="#encyclopédie1751">quelque autre</rdg>
                     <rdg source="#encyclopédie1770">quelqu'autre </rdg>
@@ -141,37 +141,37 @@
                     <rdg source="#encyclopédie1751">pro Cluentio,</rdg>
                     <rdg source="#encyclopédie1770"><hi rend="italic">pro Cluentio</hi>,</rdg>
                 </app>
-                    fait mention d’une femme milésienne qui fut punie du dernier supplice pour avoir, après le décès de son mari, fait périr l’enfant dont elle étoit enceinte, moyennant une somme d’argent qui lui avoit été donnée par les héritiers que son mari avoit substitués à ce posthume ; au second cas elles étoient seulement bannies pour un certain tems, suivant les rescrits des empereurs.</p>
+                fait mention d’une femme milésienne qui fut punie du dernier supplice pour avoir, après le décès de son mari, fait périr l’enfant dont elle étoit enceinte, moyennant une somme d’argent qui lui avoit été donnée par les héritiers que son mari avoit substitués à ce posthume ; au second cas elles étoient seulement bannies pour un certain tems, suivant les rescrits des empereurs.</p>
             <p>La religion chrétienne plus pure que les  
                 <app>
                     <rdg source="#encyclopédie1751">lois des Juifs &amp; des Romains,</rdg>
                     <rdg source="#encyclopédie1770">loix des Juifs et des Romains,</rdg>
                 </app>
-                    tient pour homicide celle qui détruit son fruit avant qu’il soit vivant, 
+                tient pour homicide celle qui détruit son fruit avant qu’il soit vivant, 
                 <app>
                     <rdg source="#encyclopédie1751">aussi bien</rdg>
                     <rdg source="#encyclopédie1770">aussi-bien</rdg>
                 </app>
-                    que celle qui le détruit après lui avoir donné la naissance ; 
+                que celle qui le détruit après lui avoir donné la naissance ; 
                 <app>
                     <rdg source="#encyclopédie1751">il semble néanmoins que dans ce dernier cas le crime soit plus grand, parce que l’enfant est privé du <seg>baptême.<note n="3" type="historical" place="margin">On voit encore l'impact religieux sur la période, et la volonté de transmission voulue par l'église</note></seg></rdg>
                     <rdg source="#encyclopédie1770">au reste quant au premier cas, pendant que la génération sera un mystere, nous ne saurions en évaluer l'énormité.</rdg>
                 </app>
             </p>
-                <app>
-                    <rdg source="#encyclopédie1751">
-            <p>Un ancien arrêt du 22 Décembre 1480, condamna une femme qui avoit suffoqué ou autrement tué son enfant, à être brûlée vive.</p>
-            <p>La peine n’est pourtant pas si rigoureuse suivant l’édit d’Henri II. de l’année 1556, donné contre les filles &amp; femmes qui celent leur grossesse &amp; leur enfantement ; cet édit veut que celles qui se trouveront dans ce cas sans en avoir pris témoignage suffisant, même de la vie &amp; de la mort de leur enfant lors de l’issue de leur ventre, &amp; l’enfant ayant été privé du baptême &amp; de la sépulture publique &amp; accoutumée, elles soient tenues pour avoir homicidé leur enfant, &amp; pour réparation publique, punies de mort &amp; du dernier supplice, de telle rigueur que la qualité particuliere du cas le méritera.</p>
-            <xr>On renouvelle de tems en tems la publication de cet édit, &amp; depuis il y a eu plusieurs exemples de femmes pendues pour avoir tué leurs enfans. Voyez 
-                <ref target="https://enccre.academie-sciences.fr/encyclopedie/article/v5-1281-0/">Enfant </ref>
-                &amp; 
-                <ref target="https://enccre.academie-sciences.fr/encyclopedie/article/v6-391-0/">Exposition d’enfant</ref>
-                , &amp; 
-                <ref target="https://enccre.academie-sciences.fr/encyclopedie/article/v15-2272-1/">Suppression de part</ref>
-                . (A)</xr>
-                    </rdg>
-                    <rdg source="#encyclopédie1770"></rdg>
-                </app>
-    </body>
-</text>
+            <app>
+                <rdg source="#encyclopédie1751">
+                    <p>Un ancien arrêt du 22 Décembre 1480, condamna une femme qui avoit suffoqué ou autrement tué son enfant, à être brûlée vive.</p>
+                    <p>La peine n’est pourtant pas si rigoureuse suivant l’édit d’Henri II. de l’année 1556, donné contre les filles &amp; femmes qui celent leur grossesse &amp; leur enfantement ; cet édit veut que celles qui se trouveront dans ce cas sans en avoir pris témoignage suffisant, même de la vie &amp; de la mort de leur enfant lors de l’issue de leur ventre, &amp; l’enfant ayant été privé du baptême &amp; de la sépulture publique &amp; accoutumée, elles soient tenues pour avoir homicidé leur enfant, &amp; pour réparation publique, punies de mort &amp; du dernier supplice, de telle rigueur que la qualité particuliere du cas le méritera.</p>
+                    <xr>On renouvelle de tems en tems la publication de cet édit, &amp; depuis il y a eu plusieurs exemples de femmes pendues pour avoir tué leurs enfans. Voyez 
+                        <ref target="https://enccre.academie-sciences.fr/encyclopedie/article/v5-1281-0/">Enfant </ref>
+                        &amp; 
+                        <ref target="https://enccre.academie-sciences.fr/encyclopedie/article/v6-391-0/">Exposition d’enfant</ref>
+                        , &amp; 
+                        <ref target="https://enccre.academie-sciences.fr/encyclopedie/article/v15-2272-1/">Suppression de part</ref>
+                        . (A)</xr>
+                </rdg>
+                <rdg source="#encyclopédie1770"></rdg>
+            </app>
+        </body>
+    </text>
 </TEI>
