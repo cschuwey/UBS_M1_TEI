@@ -8,7 +8,7 @@
                 <meta charset="UTF-8"/>
                 <title>Jouissance</title>
                 <style>
-                    @import url('https://fonts.googleapis.com/css2?family=Lora:wght@400;700&amp;family=Pinyon+Script&amp;display=swap');
+                     @import url('https://fonts.googleapis.com/css2?family=Lora:wght@400;700&amp;family=Pinyon+Script&amp;display=swap');
                     body {
                         font-family: 'Lora', serif;
                         background-color: #e1dbbd;
@@ -21,7 +21,7 @@
                         font-family: 'Pinyon Script', cursive;
                         font-size: 55px;
                         font-weight: normal;
-                        color: #cd5283;
+                        color: #94bff8;
                     }
 
                     .strophe {
@@ -31,7 +31,7 @@
 
                     .vers {
                         margin: 1px;
-                        color: #59434B;
+                        color: #2e924f;
                         font-family: 'Lora', serif;
                     }
 
@@ -42,7 +42,7 @@
 
                     .personnage {
                         font-weight: bold;
-                        color: #493653;
+                        color: #e65921;
                     }
                 </style>
             </head>
