@@ -4,20 +4,30 @@
     exclude-result-prefixes="xs" version="2.0">
 
     <xsl:template match="tei:TEI">
-         
+
         <html>
             <head>
-                <title>
-            </title>
+                <title> </title>
             </head>
             <body>
                 <xsl:apply-templates select="//tei:text/tei:body"/>
             </body>
         </html>
     </xsl:template>
+    <xsl:template match="tei:head">
+        <h1 style="font-weight:bold; color:pink; text-align:center">
+            <xsl:apply-templates/>
+        </h1>
+    </xsl:template>
+    <xsl:template match="tei:lg">
+        <p style="text-align:center">
+            <xsl:apply-templates select="@rhyme"><br/>
+        </xsl:apply-templates>
+        </p>
+    </xsl:template>
+    
     <xsl:template match="tei:l">
-        <p style="color:red">
-<p><xsl:apply-templates/></p>
-    </p></xsl:template>
-  
+        <xsl:apply-templates/>
+        <br/>
+    </xsl:template>
 </xsl:stylesheet>
