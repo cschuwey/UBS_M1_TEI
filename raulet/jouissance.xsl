@@ -21,8 +21,8 @@
     </xsl:template>
     <xsl:template match="tei:lg">
         <p style="text-align:center">
-            <xsl:apply-templates select="@rhyme"><br/>
-        </xsl:apply-templates>
+            <xsl:apply-templates select="@rhyme"/><br/>
+            <xsl:apply-templates/>
         </p>
     </xsl:template>
     
