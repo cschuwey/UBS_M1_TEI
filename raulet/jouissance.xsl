@@ -6,7 +6,10 @@
     <xsl:template match="tei:TEI">
          
         <html>
-            <head/>
+            <head>
+                <title>
+            </title>
+            </head>
             <body>
                 <xsl:apply-templates select="//tei:text/tei:body"/>
             </body>
