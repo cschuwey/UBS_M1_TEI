@@ -9,8 +9,10 @@
     
     <xsl:template match="tei:TEI">
         <html>
-            <head/>
+            <head>
+            </head>
             <body>
+                <xsl:apply-templates select="tei:teiHeader//tei:titleStmt"/>
                 <xsl:apply-templates select="tei:text/tei:body/tei:entry"/>
                 <xsl:apply-templates select="tei:text/tei:body/tei:p"/>
                 <xsl:apply-templates select="tei:text/tei:body//tei:xr"/>
@@ -18,16 +20,25 @@
         </html>
     </xsl:template>
     
+    <xsl:template match="tei:titleStmt/tei:title">
+        <h1 style="text-align:center"><xsl:apply-templates/></h1>
+    </xsl:template>
+    
+    <xsl:template match="tei:titleStmt/tei:author">
+        <h2 style="text-align:center;font-style:italic"><xsl:apply-templates/></h2>
+    </xsl:template>
+    
     <xsl:template match="tei:entry">
-        <p>
+        <h4>
             <strong>
                 <xsl:apply-templates select="tei:form/tei:orth"/>
             </strong>
-            :
+         </h4>
+         <h5>
             <em>
                 <xsl:apply-templates select="tei:sense/tei:def"/>
             </em>
-        </p>
+        </h5>
     </xsl:template>
     
     <xsl:template match="tei:p">
@@ -52,7 +63,7 @@
     </xsl:template>
     
     <xsl:template match="tei:note">
-        <em style="color:slategray">
+        <em style="slategray">
             (<xsl:apply-templates/>)
         </em>
     </xsl:template>
