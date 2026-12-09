@@ -15,6 +15,11 @@
                     h1 {
                     text-align: center;
                     }
+                    h3 {
+                    text-align: center;
+
+                    }
+
                     .variation {
                     color: transparent;
                     font-size: 0.4em;
@@ -29,11 +34,7 @@
             </head>
             <body>
                 <xsl:apply-templates select="tei:teiHeader//tei:titleStmt"/>
-                <xsl:apply-templates select="tei:text//tei:form"/>
-                <xsl:apply-templates select="tei:text//tei:gramGrp"/>
-                <xsl:apply-templates select="tei:text//tei:sense"/>
-                <xsl:apply-templates select="tei:text//tei:p"/>
-                <xsl:apply-templates select="tei:standOff//tei:p"/>
+                <xsl:apply-templates select="tei:text//tei:body"/>
             </body>
         </html>
     </xsl:template>
@@ -43,11 +44,15 @@
     </xsl:template>
     
     <xsl:template match="tei:titleStmt//tei:author">
-        <p><xsl:apply-templates/></p>
+        <h3><xsl:apply-templates/></h3>
     </xsl:template>
     
-    <xsl:template match="tei:titleStmt//tei:author[@source='#Mingard']">
-        <font color="red"><xsl:apply-templates/></font>
+    <xsl:template match="tei:titleStmt//tei:author[@xml:id='Mingard']">
+       <h3><span style="color:red"><xsl:apply-templates/></span></h3>
+    </xsl:template>
+
+    <xsl:template match="tei:form">
+        <p><xsl:apply-templates/></p>
     </xsl:template>
     
     <xsl:template match="tei:sense">
@@ -59,6 +64,7 @@
     </xsl:template>
     
     <xsl:template match="tei:rdg[@source='#Ed_DeFelice']">
+        <xsl:text> </xsl:text>
         <span class="variation"><xsl:apply-templates/></span>
     </xsl:template>
     
