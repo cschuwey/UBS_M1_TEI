@@ -52,7 +52,7 @@
     </xsl:template>
     
     <xsl:template match="tei:note">
-        <em style="slategray">
+        <em style="color:slategray">
             (<xsl:apply-templates/>)
         </em>
     </xsl:template>
