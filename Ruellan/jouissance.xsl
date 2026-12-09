@@ -11,7 +11,7 @@
                     @import url('https://fonts.googleapis.com/css2?family=Lora:wght@400;700&amp;family=Pinyon+Script&amp;display=swap');
                     body {
                         font-family: 'Lora', serif;
-                        background-color: #f5b29e;
+                        background-color: #e1dbbd;
                         color: #1c297e;
                         text-align: center;
                         padding: 65px;
