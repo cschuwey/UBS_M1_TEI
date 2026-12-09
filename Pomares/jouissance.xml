@@ -1,10 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-
-<?xml-model href="https://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" 
-
-    type="application/xml" 
-
-    schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng"
+type="application/xml"
+            schematypens="http://relaxng.org/ns/structure/1.0"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
     
     <teiHeader>
@@ -28,7 +25,7 @@
                     <l>Ta flamme et ton respect m'ont enfin <seg> désar<rhyme label="a">mée</rhyme></seg> ; </l>
                     <l>Dans nos embrassements, je mets tout mon <seg> bonh<rhyme label="b">eur</rhyme></seg> </l>        
                     <l>Et je ne connais plus de vertu ni d'<seg>honn<rhyme label="b">eur</rhyme></seg> </l>
-                    <l>Puisque j'aime <name> Tirsis </name> et que j'en suis <seg> ai<rhyme label="a">mée</rhyme></seg>.</l></lg>
+                    <l>Puisque j'aime <app> <rdg wit="1"> Tirsis</rdg> <rdg wit="2">Tyrsis</rdg></app>  et que j'en suis <seg> ai<rhyme label="a">mée</rhyme></seg>.</l></lg>
                 
                 <lg type="tercet" rhyme="ccd">
                     <l>O vous, faibles esprits, qui ne connaissez <seg>p<rhyme label="c">as</rhyme></seg> </l>
@@ -42,5 +39,5 @@
             </lg>       
             
         </body>
-    </text>          
+    </text>   
 </TEI>
