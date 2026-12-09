@@ -13,7 +13,7 @@
             <body>
                 <xsl:apply-templates select="tei:text/tei:body/tei:entry"/>
                 <xsl:apply-templates select="tei:text/tei:body/tei:p"/>
-                <xsl:apply-templates select="tei:text/tei:body/tei:xr"/>
+                <xsl:apply-templates select="tei:text/tei:body//tei:xr"/>
             </body>
         </html>
     </xsl:template>
