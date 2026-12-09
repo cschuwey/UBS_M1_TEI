@@ -13,8 +13,8 @@
         </html>
     </xsl:template>
     <xsl:template match="tei:l">
-        <span style="color:red">
+        <p style="color:red">
 <p><xsl:apply-templates/></p>
-    </span></xsl:template>
+    </p></xsl:template>
   
 </xsl:stylesheet>
