@@ -17,26 +17,26 @@
         <body>
             <head>Jouissance</head>
             <lg type="quatrain" rhyme="abba">
-                <l> Aujourd'hui dans tes bras <caesura/> j'ai demeuré pâmée, <rhyme label="a"> </rhyme> </l>    
-                <l>Aujourd'hui, cher <name>Tirsis</name>,<caesura/> ton amoureuse ardeur </l>
-                <l>Triomphe impunément<caesura/> de toute ma pudeur</l>
-                <l>Et je cède aux transports <caesura/>dont mon âme est charmée.</l>
+                <l> Aujourd'hui dans tes bras <caesura/> j'ai demeuré pâmée, <rhyme label="A"/>  </l>    
+                <l>Aujourd'hui, cher <name>Tirsis</name>,<caesura/> ton amoureuse ardeur <rhyme label="B"/></l>
+                <l>Triomphe impunément<caesura/> de toute ma pudeur <rhyle label="B"/></l>
+                <l>Et je cède aux transports <caesura/>dont mon âme est charmée. <rhyme label="A"/> </l>
             </lg> 
             <lg type="quatrain">
-                <l>Ta flamme et ton respect <caesura/>m'ont enfin désarmée ;</l>
-                <l>Dans nos embrassements, <caesura/>je mets tout mon bonheur </l>
-                <l>Et je ne connais plus <caesura/>de vertu ni d'honneur</l>
-                <l>Puisque j'aime <name>Tirsis</name> <caesura/>et que j'en suis aimée.</l>
+                <l>Ta flamme et ton respect <caesura/>m'ont enfin désarmée ; <rhyme label="A"/> </l>
+                <l>Dans nos embrassements, <caesura/>je mets tout mon bonheur <rhyme label="B"/></l>
+                <l>Et je ne connais plus <caesura/>de vertu ni d'honneur<rhyme label="B"/></l>
+                <l>Puisque j'aime <name>Tirsis</name> <caesura/>et que j'en suis aimée. <rhyme label="A"/> </l>
             </lg>
             <lg type="tercet">
-                <l>O vous, faibles esprits, <caesura/>qui ne connaissez pas</l>
-                <l>Les plaisirs les plus doux <caesura/>que l'on goûte ici-bas,</l>
-                <l>Apprenez les transports <caesura/>dont mon âme est ravie !</l>
+                <l>O vous, faibles esprits, <caesura/>qui ne connaissez pas <rhyme label="C"/></l>
+                <l>Les plaisirs les plus doux <caesura/>que l'on goûte ici-bas, <rhyme label="C"/></l>
+                <l>Apprenez les transports <caesura/>dont mon âme est ravie ! <rhyme label="D"/></l>
             </lg>
             <lg type="tercet">
-                <l>Une douce langueur <caesura/>m'ôte le sentiment,</l>
-                <l>Je meurs entre les bras <caesura/>de mon fidèle Amant, </l>
-                <l>Et c'est dans cette mort<caesura/> que je trouve la vie.</l>
+                <l>Une douce langueur <caesura/>m'ôte le sentiment, <rhyme label="E"/></l>
+                <l>Je meurs entre les bras <caesura/>de mon fidèle Amant, <rhyme label="E"/></l>
+                <l>Et c'est dans cette mort<caesura/> que je trouve la vie.<rhyme label="D"/></l>
             </lg>
         </body>
     </text>
