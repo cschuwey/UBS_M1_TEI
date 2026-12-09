@@ -6,31 +6,58 @@
         <html>
             <head> </head>
             <body> 
-               <h1>Encyclopédie</h1>
+              <xsl:apply-templates select="//tei:header"/>
+              <xsl:apply-templates select="//tei:gramGrp"/>
               <xsl:apply-templates select="//tei:form"/>
-              <xsl:apply-templates select="//tei:lem [@wit='1']"/>
-              <xsl:apply-templates select="//tei:lem [@wit='a']"/>
-              <xsl:apply-templates select="//tei:rdg [@wit='2']"/>
-              <xsl:apply-templates select="//tei:rdg [@wit='a']"/>                        
+                <xsl:apply-templates select="//tei:bibl [@n='1']"/>
+                <xsl:apply-templates select="//tei:lem"/>
+                <xsl:apply-templates select="//tei:bibl [@n='2']"/>
+                <xsl:apply-templates select="//tei:rdg"/>                      
             </body>
-        </html>
+        </html>  
+    </xsl:template>
+    <xsl:template match="tei:gramGrp">
+        <span style="font-size:14pt" ><i><xsl:apply-templates/></i></span>
+    </xsl:template>
 
-</xsl:template>
+<xsl:template match="tei:bibl [@n='1']">
+        <span style="color:red;font-size:18pt" ><i><xsl:apply-templates/></i></span>
+    </xsl:template>
+
+    <xsl:template match="tei:bibl [@n='2']">
+        <span style="color:red;font-size:18pt"><i><xsl:apply-templates/></i></span>
+    </xsl:template>
+
+<xsl:template match="tei:foreign">
+        <span><i><xsl:apply-templates/></i></span>
+    </xsl:template>
+
     <xsl:template match="tei:form">
-        <strong><p><xsl:apply-templates/></p></strong>
+        <p><strong><xsl:apply-templates/></strong></p>
     </xsl:template>
 
-    <xsl:template match="tei:lem [@wit='1']">
-        <i><p style="color:red"><xsl:apply-templates/></p></i>
-    </xsl:template>
+    <xsl:template match="tei:lem">
+      <p style="color:green;text-align:center;font-size:20pt"><xsl:apply-templates/></p>
+      </xsl:template>
 
-    <xsl:template match="tei:rdg [@wit='2']">
-        <i><span style="color:red"><xsl:apply-templates/></span></i>
-    </xsl:template>
-
-     <xsl:template match="tei:def">
+       <xsl:template match="tei:rdg">
+      <p style="color:green;text-align:center;font-size:20pt"><xsl:apply-templates/></p>
+      </xsl:template>
+    
+    <xsl:template match="tei:def">
         <p style="font-size:14pt"><xsl:apply-templates/></p>
     </xsl:template>
-    
 
+    <xsl:template match="tei:header">
+        <span style="color:red;font-size:18pt"><strong><xsl:apply-templates/></strong></span>
+    </xsl:template>
+
+    <xsl:template match="tei:xr">
+        <span><i><xsl:apply-templates/></i></span>
+    </xsl:template>
+
+    <xsl:template match="tei:note">
+        <span><i><xsl:apply-templates/></i></span>
+    </xsl:template>
+    
 </xsl:stylesheet>
