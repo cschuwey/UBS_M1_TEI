@@ -5,56 +5,54 @@
     exclude-result-prefixes="xs"
     version="2.0">
     
-    <xsl:template match="tei:TEI">
+    <xsl:template match="tei:TEI"> <!--1ère chose: déclarer la TEI-->
         <html>
             <head>
             </head>
-                <body> 
-                    <xsl:apply-templates select="//tei:orth"/>
-                    <xsl:apply-templates select="//tei:number"/>
-                    <xsl:apply-templates select="//tei:gen"/>
-                    <xsl:apply-templates select="//tei:usg"/>
-                    <xsl:apply-templates select="//tei:def"/>
-                    
-                </body>
+            <body> 
+                <xsl:apply-templates select="//tei:body"/> <!--ici body reprend tout les éléments (enfants, petit-enfants...) -->
+                
+            </body>
         </html>
     </xsl:template>
     <xsl:template match="tei:def">
-        <p><xsl:apply-templates/></p>
+        <span style="text-align:justify"><p><xsl:apply-templates/></p></span>
     </xsl:template>
-
+    
     <xsl:template match="tei:orth">
-        <span style="text-decoration:underline"><strong><xsl:apply-templates/></strong></span>
+       <span style="text-decoration:underline"><strong><xsl:apply-templates/></strong></span>
     </xsl:template>
     
     <xsl:template match="tei:ref">
         <i><xsl:apply-templates/></i>
     </xsl:template>
- 
+    
     <xsl:template match="tei:emph">
         <span style="color:red"><strong><xsl:apply-templates/></strong></span>
     </xsl:template>
 
-    <xsl:template match="tei:etym">
-        <p><xsl:apply-templates/></p>
-    </xsl:template>
-
     <xsl:template match="tei:mentionned">
-    <span style="color:blue"><i><xsl:apply-templates/></i></span>
+        <span style="color:blue"><i><xsl:apply-templates/></i></span> <!--mentionned est un élément compris dans étym-->
     </xsl:template>
-
+    
     <xsl:template match="tei:item">
-    <p style="font-size: 11pt"><xsl:apply-templates/></p>
+        <p style="font-size: 11pt"><xsl:apply-templates/></p>
     </xsl:template>
-
+    
     <xsl:template match="tei:author">
         <strong><xsl:apply-templates/></strong>
     </xsl:template>
-  
-   <xsl:template match="tei:ref[@type='title']">
+    
+    <xsl:template match="tei:ref[@type='title']">
         <span style="background-color:yellow"><i><xsl:apply-templates/></i></span>
     </xsl:template>
-
+    
     <xsl:template match="tei:etym/tei:date">
         <strong><xsl:apply-templates/></strong>
     </xsl:template>
+   
+    <xsl:template match="tei:item[@type='literal']/tei:ref">
+        <i><strong><span style="color:green"><xsl:apply-templates/></span></strong></i>
+    </xsl:template>
+
+</xsl:stylesheet>
