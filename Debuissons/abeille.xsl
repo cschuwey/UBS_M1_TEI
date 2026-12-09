@@ -10,12 +10,7 @@
             <head>
             </head>
             <body>
-                <xsl:apply-templates select="//tei:orth"/>
-                <xsl:apply-templates select="//tei:number"/>
-                <xsl:apply-templates select="//tei:def"/>
-                <xsl:apply-templates select="//tei:note"/>
-                <xsl:apply-templates select="//tei:gen"/>
-                <xsl:apply-templates select="//tei:usg"/>
+                <xsl:apply-templates select="//tei:text/tei:body"/>
             </body>
         </html>
     </xsl:template>
@@ -56,4 +51,23 @@
         </div>
     </xsl:template>
 
+<!-- Mot en italique -->
+    <xsl:template match="tei:emph">
+      <span style="font-weight: bold; font-style: italic">
+        <xsl:apply-templates/>
+      </span>
+    </xsl:template>
+
+<!-- Mot avec hyperlien -->
+    <xsl:template match="tei:xr">
+      <span style="color : red">
+        <xsl:apply-templates/>
+      </span>
+    </xsl:template>
+
+    <xsl:template match="tei:ref">
+      <span style="color : black; text-decoration: underline">
+        <xsl:apply-templates/>
+      </span>
+    </xsl:template>
 </xsl:stylesheet>
