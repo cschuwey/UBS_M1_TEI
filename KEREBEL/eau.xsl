@@ -12,7 +12,9 @@
                   <title> Notices sur l'eau </title>
             </head>
             <body>
-                  <h1> EAU </h1>
+                 <h1 style="text-align:center"> 
+                     <xsl:apply-templates select="tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:title"/>
+                </h1>
                  <xsl:apply-templates select="tei:text/tei:body"/>  
             </body>
         </html>    
@@ -38,7 +40,7 @@
 
       <xsl:template match="tei:note">
         <span style="color:orange">
-             <xsl:apply-templates/>
+             (<xsl:apply-templates/>)
         </span>
     </xsl:template>
     
